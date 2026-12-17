@@ -167,7 +167,7 @@ header.solid{border-color:var(--linea)}
 .esencia dt{font-size:14px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--pizarra);padding-top:3px}
 .esencia dd{font-size:19px}
 .nombre{text-align:center}
-.wordmark{font-family:var(--serif);font-size:clamp(44px,9vw,120px);letter-spacing:.06em;line-height:1.1;margin:10px 0 28px;overflow-wrap:anywhere}
+.wordmark{font-family:var(--serif);font-size:clamp(26px,9.4vw,120px);letter-spacing:.06em;line-height:1.1;margin:10px 0 28px;white-space:nowrap}
 .wordmark b{font-weight:400;color:var(--bronce)}
 .nombre .lead{margin:0 auto}
 .logo-fig{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:48px}
