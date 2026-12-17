@@ -1,4 +1,4 @@
-# Genera las páginas de Patreemonial Growth con encabezado y pie comunes.
+# Genera las páginas de PaTREEmonial Growth con encabezado y pie comunes.
 # Uso: python3 herramientas/generar_sitio.py  (desde la raíz del repositorio)
 # Versiona CSS/JS por hash para que el navegador no muestre archivos viejos.
 import hashlib, os
@@ -7,7 +7,7 @@ DOM = 'https://patreemonial.com'
 def _v(f): return hashlib.md5(open(ROOT + f, 'rb').read()).hexdigest()[:8]
 
 WA_NUM = '+52 55 8867 3288'
-WA_LINK = 'https://wa.me/525588673288?text=Hola%2C%20me%20gustar%C3%ADa%20conocer%20c%C3%B3mo%20ser%20socio%20de%20Patreemonial.'
+WA_LINK = 'https://wa.me/525588673288?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20PaTREEmonial'
 WA_ICON = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#25D366"/><path fill="#fff" d="M16.02 6.5c-5.24 0-9.5 4.25-9.5 9.48 0 1.67.44 3.3 1.27 4.74L6.44 25.6l5.02-1.32a9.5 9.5 0 0 0 4.55 1.16h.01c5.23 0 9.49-4.25 9.49-9.48 0-2.53-.99-4.91-2.78-6.7a9.42 9.42 0 0 0-6.71-2.76zm0 17.33h-.01a7.88 7.88 0 0 1-4.01-1.1l-.29-.17-2.98.78.8-2.9-.19-.3a7.85 7.85 0 0 1-1.2-4.18c0-4.35 3.54-7.88 7.89-7.88 2.1 0 4.08.82 5.57 2.31a7.83 7.83 0 0 1 2.3 5.58c0 4.35-3.54 7.86-7.88 7.86zm4.32-5.89c-.24-.12-1.4-.69-1.62-.77-.22-.08-.37-.12-.53.12-.16.24-.61.77-.75.93-.14.16-.28.18-.51.06-.24-.12-1-.37-1.91-1.18-.7-.63-1.18-1.41-1.32-1.64-.14-.24-.01-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.53-1.28-.73-1.75-.19-.46-.39-.4-.53-.4h-.45c-.16 0-.42.06-.63.3-.22.24-.83.81-.83 1.97 0 1.16.85 2.29.97 2.45.12.16 1.67 2.55 4.05 3.57.57.24 1.01.39 1.35.5.57.18 1.09.15 1.5.09.46-.07 1.4-.57 1.6-1.12.2-.55.2-1.03.14-1.12-.06-.1-.22-.16-.46-.28z"/></svg>'
 
 # Íconos de línea (trazo marino, un solo detalle en bronce), según el manual
@@ -59,12 +59,12 @@ def page(fname, title, desc, body, noindex=False, abs_paths=False):
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
-<meta property="og:site_name" content="Patreemonial Growth">
+<meta property="og:site_name" content="PaTREEmonial Growth">
 <meta property="og:url" content="{url(fname)}">
 <meta property="og:image" content="{DOM}/assets/img/og-patreemonial.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Patreemonial Growth">
+<meta property="og:image:alt" content="PaTREEmonial Growth">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0C2340">
 <link rel="canonical" href="{url(fname)}">{chr(10) + '<meta name="robots" content="noindex,follow">' if noindex else ''}
@@ -78,7 +78,7 @@ def page(fname, title, desc, body, noindex=False, abs_paths=False):
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="{P}index.html" aria-label="Patreemonial Growth, inicio"><img src="{P}assets/logos/patreemonial-simbolo-color.svg" alt="Patreemonial Growth" width="54" height="61"></a>
+    <a class="brand" href="{P}index.html" aria-label="PaTREEmonial Growth, inicio"><img src="{P}assets/logos/patreemonial-simbolo-color.svg" alt="PaTREEmonial Growth" width="54" height="61"></a>
     <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
     <nav class="menu" id="menu" aria-label="Principal">{links}<a href="{P}contacto.html" class="btn btn-primary{cta_active}">Agendar una llamada</a></nav>
   </div>
@@ -89,12 +89,12 @@ def page(fname, title, desc, body, noindex=False, abs_paths=False):
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div class="fbrand"><img src="{P}assets/logos/patreemonial-vertical-blanco.svg" alt="Patreemonial Growth" width="220" height="234" loading="lazy"><p class="lema">Raíces firmes, patrimonio que crece.</p></div>
+      <div class="fbrand"><a href="{P}index.html" aria-label="PaTREEmonial Growth, ir al inicio"><img src="{P}assets/logos/patreemonial-vertical-blanco.svg" alt="PaTREEmonial Growth" width="220" height="234" loading="lazy"></a><p class="lema">Raíces firmes, patrimonio que crece.</p></div>
       <div><h2 class="fh">Sitio</h2><ul>{''.join(f'<li><a href="{P}{h}">{t}</a></li>' for h, t in NAV[1:])}<li><a href="{P}contacto.html">Contacto</a></li></ul></div>
       <div><h2 class="fh">Contacto</h2><ul><li><a href="tel:+524771579766">Teléfono +52 477 157 9766</a></li><li><a href="{WA_LINK}" target="_blank" rel="noopener">WhatsApp {WA_NUM}</a></li><li>México · Dallas–Fort Worth, Texas</li></ul></div>
     </div>
     <div class="member"><span>Miembro de</span><a href="https://theexogroup.com" target="_blank" rel="noopener" aria-label="EXO GROUP"><img src="{P}assets/img/aliados/exogroup-blanco.png" alt="EXO GROUP" width="112" height="70" loading="lazy"></a></div>
-    <div class="legalnote"><p>{LEGAL}</p><div><p>© <span id="yr">2026</span> Patreemonial Growth</p><div class="fbottom-links"><a href="{P}aviso-privacidad.html">Aviso de privacidad</a><button type="button" data-cookie-settings>Configurar cookies</button></div></div></div>
+    <div class="legalnote"><p>{LEGAL}</p><div><p>© <span id="yr">2026</span> PaTREEmonial Growth</p><div class="fbottom-links"><a href="{P}aviso-privacidad.html">Aviso de privacidad</a><button type="button" data-cookie-settings>Configurar cookies</button></div></div></div>
   </div>
 </footer>
 <a class="wa" href="{WA_LINK}" target="_blank" rel="noopener" aria-label="Escríbanos por WhatsApp al {WA_NUM}">{WA_ICON}</a>
@@ -131,11 +131,11 @@ TREE = [
 ]
 
 # ================= INICIO =================
-page('index.html', 'Patreemonial Growth | Raíces firmes, patrimonio que crece.',
+page('index.html', 'PaTREEmonial Growth | Raíces firmes, patrimonio que crece.',
 'Inversión en proyectos residenciales en Dallas–Fort Worth, desde México o desde Estados Unidos, con el Método TREE®: transparencia, respaldo, estructura y expansión.', f'''
 <section class="hero">
   <div class="wrap">
-    <span class="label">Patreemonial Growth</span>
+    <span class="label">PaTREEmonial Growth</span>
     <h1>Raíces firmes, patrimonio que crece.</h1>
     <p class="lead">Inversión en proyectos residenciales en Dallas–Fort Worth, desde México o desde Estados Unidos.</p>
     <div class="ctas"><a href="contacto.html" class="btn btn-primary">Agendar una llamada</a><a href="metodo-tree.html" class="btn btn-outline">Conocer el Método TREE®</a></div>
@@ -144,7 +144,7 @@ page('index.html', 'Patreemonial Growth | Raíces firmes, patrimonio que crece.'
 
 <section class="tight">
   <div class="wrap">
-    <span class="label rv">Patreemonial en una página</span>
+    <span class="label rv">PaTREEmonial en una página</span>
     <h2 class="rv">Usted invierte en vivienda en Dallas–Fort Worth sin armar por su cuenta la empresa, los aliados ni la estructura.</h2>
     <div class="cols3">
       <div class="col rv"><span class="n">Qué es</span><p>Una plataforma que dirige capital de México y Estados Unidos hacia proyectos de vivienda en DFW, a través de una SAPI mexicana y una LLC en Texas.</p></div>
@@ -195,7 +195,7 @@ page('index.html', 'Patreemonial Growth | Raíces firmes, patrimonio que crece.'
 {cta()}''')
 
 # ================= MÉTODO TREE =================
-page('metodo-tree.html', 'Método TREE® | Patreemonial Growth',
+page('metodo-tree.html', 'Método TREE® | PaTREEmonial Growth',
 'Transparencia, Respaldo, Estructura y Expansión: los cuatro principios del Método TREE® que ordenan cómo se cuida su capital.', head('Nuestra metodología', 'Método TREE®',
 'Antes de hablar de rendimiento, cuatro principios ordenan cómo se cuida su capital.') + f'''
 <section>
@@ -228,7 +228,7 @@ PERFILES = [
  ('socios', 'El ejecutivo', 'Desde México', 'Tiene un puesto alto y poco tiempo. Su patrimonio ha ganado plusvalía, pero esa plusvalía no le genera flujo mientras no venda.', 'Que su patrimonio trabaje sin descuidar su carrera, a través de una empresa que ya resolvió el camino.'),
  ('ubicacion', 'El empresario', 'Desde Estados Unidos', 'Ve crecer la ciudad todos los días, pero su negocio lo absorbe, y armar aliados financieros y de construcción le tomaría años.', 'Participar en proyectos de vivienda sin poner todo el capital ni construir la red desde cero.'),
 ]
-page('por-que-dallas.html', 'Por qué Dallas–Fort Worth | Patreemonial Growth',
+page('por-que-dallas.html', 'Por qué Dallas–Fort Worth | PaTREEmonial Growth',
 'DFW sigue sumando habitantes, hogares y empleo. Por eso, elegir bien dónde y qué construir importa más que nunca.', f'''
 <section class="page-head">
   <div class="wrap">
@@ -291,7 +291,7 @@ page('por-que-dallas.html', 'Por qué Dallas–Fort Worth | Patreemonial Growth'
   </div>
 </section>
 {ROMBO}
-{cta('Patreemonial pone la estructura; usted decide cuánto sembrar.')}''')
+{cta('PaTREEmonial pone la estructura; usted decide cuánto sembrar.')}''')
 
 # ================= CÓMO INVERTIR =================
 RUTAS = [
@@ -304,13 +304,13 @@ PASOS_US = [('info', 'Conozca el proyecto', 'Presentación y Memorándum de Inve
 def pasos(lst):
     return '<ol class="pasos">' + ''.join(f'<li class="rv">{ico(i)}<h3><span>{n+1}.</span> {t}</h3><p>{d}</p></li>' for n, (i, t, d) in enumerate(lst)) + '</ol>'
 SIGLAS = [('SAPI', 'Sociedad anónima promotora de inversión: la empresa mexicana de la que usted es accionista.'), ('JV', 'Joint venture o coinversión: el contrato con el que participa desde Estados Unidos.'), ('LLC', 'Limited liability company: la empresa en Texas que administra el capital.'), ('DFW', 'Dallas–Fort Worth, el área metropolitana donde están los proyectos.')]
-page('como-invertir.html', 'Cómo invertir | Patreemonial Growth',
+page('como-invertir.html', 'Cómo invertir | PaTREEmonial Growth',
 'Dos rutas de entrada, desde México o desde Estados Unidos, con las mismas reglas. Conozca su camino paso a paso y el ciclo de 12 meses.', head('Dos rutas de entrada', 'Su capital entra desde donde está.',
 'Usted puede invertir desde México o desde Estados Unidos. En ambos casos aplican las mismas reglas.') + f'''
 <section>
   <div class="wrap">
     <div class="rutas rv" role="table" aria-label="Comparación de las dos rutas de entrada">
-      <div class="rh" role="row"><span role="columnheader"></span><div role="columnheader"><small>Si su dinero está en México</small><h2>Ruta México</h2></div><div role="columnheader"><small>Si su dinero está en Estados Unidos</small><h2>Ruta Estados Unidos</h2></div></div>
+      <div class="rh" role="row"><span role="columnheader"></span><div role="columnheader"><small>Si su dinero está en México</small><h2><img class="bandera" src="assets/img/banderas/mx.svg" alt="" width="40" height="30">Ruta México</h2></div><div role="columnheader"><small>Si su dinero está en Estados Unidos</small><h2><img class="bandera" src="assets/img/banderas/us.svg" alt="" width="40" height="30">Ruta Estados Unidos</h2></div></div>
       {''.join(f'<div class="rr" role="row"><b role="rowheader">{a}</b><span role="cell">{b}</span><span role="cell">{c}</span></div>' for a, b, c in RUTAS)}
     </div>
     <div class="igual rv">
@@ -386,7 +386,7 @@ RIESGOS = [
  ('recompra', 'Liquidez', 'El plazo de 12 meses se explica desde el inicio. La salida se solicita en la ventana anual y depende de la disponibilidad de recursos.'),
  ('mexdallas', 'Tipo de cambio y fiscal', 'Revisión con asesores en México y Estados Unidos.'),
 ]
-page('proteccion.html', 'Protección | Patreemonial Growth',
+page('proteccion.html', 'Protección | PaTREEmonial Growth',
 'Toda inversión inmobiliaria tiene riesgos. Los identificamos, los atendemos y se los comunicamos con la misma claridad que el rendimiento.', head('Protección', 'Proteger antes de crecer.',
 'Toda inversión inmobiliaria tiene riesgos. Los identificamos, los atendemos y se los comunicamos con la misma claridad que el rendimiento.') + f'''
 <section>
@@ -423,7 +423,7 @@ page('proteccion.html', 'Protección | Patreemonial Growth',
 {cta()}''')
 
 # ================= NOSOTROS =================
-page('nosotros.html', 'Nosotros | Patreemonial Growth',
+page('nosotros.html', 'Nosotros | PaTREEmonial Growth',
 'Una firma patrimonial cercana: más parecida a un despacho de confianza que a una app financiera. Raíces en México, crecimiento en Dallas.', head('Nosotros', 'Una firma patrimonial cercana.',
 'Más parecida a un despacho de confianza que a una app financiera. Confianza antes que prisa: sobria, tranquila, sin urgencia artificial.') + f'''
 <section>
@@ -440,15 +440,15 @@ page('nosotros.html', 'Nosotros | Patreemonial Growth',
 <section class="on-dark nombre">
   <div class="wrap">
     <span class="label rv">El nombre</span>
-    <p class="wordmark rv" aria-label="Patreemonial">PA<b>TREE</b>MONIAL</p>
-    <p class="lead rv">Dentro de «Patreemonial» aparece <em lang="en">tree</em>, árbol en inglés: las raíces que sostienen el crecimiento.</p>
+    <p class="wordmark rv" aria-label="PaTREEmonial">PA<b>TREE</b>MONIAL</p>
+    <p class="lead rv">Dentro de «PaTREEmonial» aparece <em lang="en">tree</em>, árbol en inglés: las raíces que sostienen el crecimiento.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <div class="split">
-      <div class="logo-fig rv"><img src="assets/logos/patreemonial-vertical-color.svg" alt="Logotipo de Patreemonial Growth: un árbol con el horizonte de Dallas entre el tronco y las ramas, y raíces profundas" width="440" height="468" loading="lazy"></div>
+      <div class="logo-fig rv"><img src="assets/logos/patreemonial-vertical-color.svg" alt="Logotipo de PaTREEmonial Growth: un árbol con el horizonte de Dallas entre el tronco y las ramas, y raíces profundas" width="440" height="468" loading="lazy"></div>
       <div>
         <span class="label rv">Un árbol que cuenta la historia</span>
         <h2 class="rv">Cada parte del logotipo tiene un significado.</h2>
@@ -480,13 +480,13 @@ page('nosotros.html', 'Nosotros | Patreemonial Growth',
   <div class="wrap quote">
     {ROMBO}
     <p class="big rv">Un patrimonio no se mide por un solo año, sino por lo que deja a su familia.</p>
-    <p class="small rv">Patreemonial Growth es la marca. Los proyectos en Dallas–Fort Worth los ejecuta Patreemonial LLC.</p>
+    <p class="small rv">PaTREEmonial Growth es la marca. Los proyectos en Dallas–Fort Worth los ejecuta PaTREEmonial LLC.</p>
   </div>
 </section>
 {cta()}''')
 
 # ================= CONTACTO =================
-page('contacto.html', 'Contacto | Patreemonial Growth',
+page('contacto.html', 'Contacto | PaTREEmonial Growth',
 'Converse con nosotros por videollamada o en persona. Reciba el Memorándum de Inversión del proyecto vigente y decida con información.', f'''
 <section class="page-head contact-head">
   <div class="wrap">
@@ -513,8 +513,8 @@ page('contacto.html', 'Contacto | Patreemonial Growth',
         <div class="field"><label for="comentarios">Comentarios</label><textarea id="comentarios" name="comentarios" rows="3" maxlength="1500"></textarea></div>
         <div class="hp" aria-hidden="true"><label for="website">Sitio web</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
         <div class="consents">
-          <label class="consent"><input type="checkbox" id="aceptaPrivacidad" required><span>He leído el <a href="aviso-privacidad.html" target="_blank">aviso de privacidad</a> y autorizo a Patreemonial Growth a usar mis datos para contactarme y atender esta solicitud. <abbr title="obligatorio">*</abbr></span></label>
-          <label class="consent"><input type="checkbox" id="aceptaMarketing"><span>Autorizo recibir publicidad, novedades e invitaciones de Patreemonial Growth y EXO GROUP por correo electrónico y WhatsApp.</span></label>
+          <label class="consent"><input type="checkbox" id="aceptaPrivacidad" required><span>He leído el <a href="aviso-privacidad.html" target="_blank">aviso de privacidad</a> y autorizo a PaTREEmonial Growth a usar mis datos para contactarme y atender esta solicitud. <abbr title="obligatorio">*</abbr></span></label>
+          <label class="consent"><input type="checkbox" id="aceptaMarketing"><span>Autorizo recibir publicidad, novedades e invitaciones de PaTREEmonial Growth y EXO GROUP por correo electrónico y WhatsApp.</span></label>
         </div>
         <div id="pg-turnstile" class="ts-box"></div>
         <button type="submit" class="btn btn-primary">Enviar</button>
@@ -527,8 +527,8 @@ page('contacto.html', 'Contacto | Patreemonial Growth',
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>''')
 
 # ================= AVISO DE PRIVACIDAD (en preparación) =================
-page('aviso-privacidad.html', 'Aviso de privacidad | Patreemonial Growth', 'Aviso de privacidad de Patreemonial Growth.',
-head('Legal', 'Aviso de privacidad', 'Estamos preparando el aviso de privacidad completo de Patreemonial Growth. Mientras tanto, si tiene dudas sobre el uso de sus datos, escríbanos por WhatsApp.') + '''
+page('aviso-privacidad.html', 'Aviso de privacidad | PaTREEmonial Growth', 'Aviso de privacidad de PaTREEmonial Growth.',
+head('Legal', 'Aviso de privacidad', 'Estamos preparando el aviso de privacidad completo de PaTREEmonial Growth. Mientras tanto, si tiene dudas sobre el uso de sus datos, escríbanos por WhatsApp.') + '''
 <section>
   <div class="wrap legal-doc" id="cookies">
     <h2>Cookies y tecnologías similares</h2>
@@ -538,19 +538,19 @@ head('Legal', 'Aviso de privacidad', 'Estamos preparando el aviso de privacidad 
 </section>''')
 
 # ================= GRACIAS =================
-page('gracias.html', 'Gracias | Patreemonial Growth', 'Recibimos su solicitud.', f'''
+page('gracias.html', 'Gracias | PaTREEmonial Growth', 'Recibimos su solicitud.', f'''
 <section class="page-head solo">
   <div class="wrap narrow">
     <span class="label">Solicitud recibida</span>
     <h1>Gracias, recibimos sus datos.</h1>
-    <p class="lead">Un asesor de Patreemonial Growth le escribirá por WhatsApp o correo electrónico para acordar una conversación. Tómese el tiempo que necesite.</p>
+    <p class="lead">Un asesor de PaTREEmonial Growth le escribirá por WhatsApp o correo electrónico para acordar una conversación. Tómese el tiempo que necesite.</p>
     {ROMBO}
     <div class="ctas"><a href="index.html" class="btn btn-primary">Volver al inicio</a><a href="metodo-tree.html" class="btn btn-outline">Conocer el Método TREE®</a><a href="{WA_LINK}" target="_blank" rel="noopener" class="btn btn-outline">Escribir por WhatsApp</a></div>
   </div>
 </section>''', noindex=True)
 
 # ================= 404 =================
-page('404.html', 'Página no encontrada | Patreemonial Growth', 'La página que busca no existe.', '''
+page('404.html', 'Página no encontrada | PaTREEmonial Growth', 'La página que busca no existe.', '''
 <section class="page-head solo">
   <div class="wrap narrow">
     <span class="label">Error 404</span>

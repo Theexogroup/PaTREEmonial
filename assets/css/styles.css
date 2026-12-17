@@ -448,6 +448,10 @@ body.ck-open{overflow:hidden}
   .barras li{grid-template-columns:76px 1fr 56px;gap:10px}
 }
 
+.bandera{display:inline-block;width:40px;height:30px;border-radius:4px;margin-right:14px;vertical-align:-3px;box-shadow:0 0 0 1px rgba(255,255,255,.35);object-fit:cover}
+.fbrand a{display:inline-block}
+@media (max-width:760px){.bandera{width:30px;height:22px;margin:0 0 8px;display:block}}
+
 /* Animación suave */
 .rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}

@@ -4,7 +4,7 @@
  * No almacenar claves aquí: RESEND_API_KEY y TURNSTILE_SECRET_KEY
  * se configuran en Cloudflare Pages → Settings → Variables and Secrets.
  */
-const MAIL_FROM = 'Web Patreemonial <notificaciones@send.theexogroup.com>';
+const MAIL_FROM = 'Web PaTREEmonial <notificaciones@send.theexogroup.com>';
 const MAIL_TO = 'buzon1.exogroup@gmail.com';
 const SUBJECT = '[WEB PATREEMONIAL] Nuevo contacto';
 const TURNSTILE_ACTION = 'patreemonial_contact';
@@ -99,7 +99,7 @@ export async function onRequestPost({ request, env }) {
 
   const fecha = new Date().toISOString();
   const html = `<!doctype html><html lang="es"><body style="font-family:Arial,sans-serif;color:#0C2340">
-    <h2 style="color:#0C2340">Nuevo contacto desde la web de Patreemonial Growth</h2>
+    <h2 style="color:#0C2340">Nuevo contacto desde la web de PaTREEmonial Growth</h2>
     <table cellpadding="9" cellspacing="0" style="border-collapse:collapse;max-width:650px;width:100%;text-align:left">
     <tr><th>Nombre</th><td>${escapeHtml(nombre)}</td></tr>
     <tr><th>Correo</th><td>${escapeHtml(correo)}</td></tr>
@@ -113,7 +113,7 @@ export async function onRequestPost({ request, env }) {
     </body></html>`;
 
   const plain = [
-    'Nuevo contacto desde la web de Patreemonial Growth',
+    'Nuevo contacto desde la web de PaTREEmonial Growth',
     'Nombre: ' + nombre,
     'Correo: ' + correo,
     'WhatsApp: ' + whatsapp,

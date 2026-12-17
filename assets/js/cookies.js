@@ -1,4 +1,4 @@
-/* Patreemonial Growth · preferencias de cookies.
+/* PaTREEmonial Growth · preferencias de cookies.
    - "Necesarias" (seguridad del formulario y preferencias) siempre activas.
    - "Analítica y publicidad" (Hotjar, Google Analytics, Meta Pixel…) solo con consentimiento.
    Para activar una herramienta en el futuro, regístrala con:
@@ -83,7 +83,7 @@
     var h = el('h2', '', 'Configurar privacidad');
     h.id = 'ck-title';
     panel.appendChild(h);
-    panel.appendChild(el('p', 'ck-desc', 'Elija qué tecnologías pueden utilizarse mientras visita Patreemonial Growth. Puede cambiar su decisión en cualquier momento desde el pie de página.'));
+    panel.appendChild(el('p', 'ck-desc', 'Elija qué tecnologías pueden utilizarse mientras visita PaTREEmonial Growth. Puede cambiar su decisión en cualquier momento desde el pie de página.'));
     var req = el('div', 'ck-opt');
     var reqT = el('div', '');
     reqT.appendChild(el('strong', '', 'Necesarias'));

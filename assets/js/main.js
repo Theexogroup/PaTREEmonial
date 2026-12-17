@@ -1,4 +1,4 @@
-/* Patreemonial Growth · scripts globales */
+/* PaTREEmonial Growth · scripts globales */
 
 /* ===== Formulario =====
    Se procesa en Cloudflare Pages Functions (/api/contacto) con Resend y Turnstile.

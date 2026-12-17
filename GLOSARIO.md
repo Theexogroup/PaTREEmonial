@@ -3,14 +3,14 @@
 Fuentes: Manual de identidad v1.1, Guía de lenguaje v1.2 y Presentación para inversionistas (diciembre 2026).
 Estado: **borrador, pendiente de confirmar por el cliente**. Todo texto nuevo del sitio (incluido un futuro blog) se revisa contra esta lista.
 
-> ⚠️ **Por decidir:** el manual dice «Patreemonial» (nunca «PaTREEmonial»); la presentación usa «PaTREEmonial». El sitio usa «Patreemonial» hasta que el cliente confirme.
+> ✅ **Decisión del cliente (17-dic-2026):** en texto, el nombre se escribe siempre **PaTREEmonial** (como en la presentación). Esto reemplaza la regla de la pág. 4 del manual. El logo conserva PATREEMONIAL® en mayúsculas.
 
 ## Nombre y entidades
 | Término | Cómo se escribe / significado en la fuente |
 |---|---|
-| Patreemonial Growth | La marca. Primera mención en un texto; después basta «Patreemonial». Siempre con doble e. Nunca «Patrimonial», «PaTREEmonial» ni «Patreemonial's». |
+| PaTREEmonial Growth | La marca. Primera mención en un texto; después basta «PaTREEmonial». Nunca «Patrimonial», «Patreemonial» ni «PaTREEmonial's». |
 | Growth | Descriptor, no parte del nombre legal. En texto corrido, con mayúscula inicial. |
-| Patreemonial LLC / LLC en Texas | Administra el capital y lo destina a los proyectos en DFW. |
+| PaTREEmonial LLC / LLC en Texas | Administra el capital y lo destina a los proyectos en DFW. |
 | SAPI mexicana | Sociedad de la que es accionista quien invierte por la ruta México; la aportación se formaliza ante notario. |
 | JV general | Contrato de coinversión con la LLC en Texas para quien invierte por la ruta Estados Unidos. |
 | Emmor SAPI de C.V. | Emite las acciones. **Escritura por confirmar** («Enmmor» / «Emmor»); no se usa en el sitio hasta confirmarla. |

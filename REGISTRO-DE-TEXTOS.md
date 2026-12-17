@@ -3,6 +3,12 @@
 Fuentes: **P** = Presentación para inversionistas (página) · **M** = Manual de identidad v1.1 · **G** = Guía de lenguaje v1.2.
 Estados: **igual**, **resumido**, **reescrito**, **agregado**, **quitado**.
 
+## Cambios pedidos por el cliente (17-dic-2026)
+- El nombre se escribe **PaTREEmonial** en todos los textos, el formulario, el correo de aviso y las cookies.
+- Mensaje de WhatsApp: «Hola, quiero información de PaTREEmonial».
+- Banderas de México y Estados Unidos en la tabla de rutas.
+- El logo del pie lleva al inicio.
+
 ## Todo el sitio
 | Texto en la web | Fuente | Estado |
 |---|---|---|
@@ -45,7 +51,7 @@ Estados: **igual**, **resumido**, **reescrito**, **agregado**, **quitado**.
 | La oportunidad: título, entrada, «exige dominar» | P3 | igual |
 | El rentista / El empresario | P3 | igual |
 | El ejecutivo | P3 «…Ya pagó su casa y tiene otra que compró en $2 M y hoy vale $4 M…» | resumido (sin cifras de precio) |
-| Patreemonial pone la estructura; usted decide cuánto sembrar. | P3 «PaTREEmonial…» | igual (escritura según el manual) |
+| PaTREEmonial pone la estructura; usted decide cuánto sembrar. | P3 | igual |
 
 ## Cómo invertir
 | Texto en la web | Original | Estado |
