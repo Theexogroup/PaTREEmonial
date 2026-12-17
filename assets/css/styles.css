@@ -460,6 +460,10 @@ body.ck-open{overflow:hidden}
 .photo .bg{position:absolute;inset:0;background:center/cover no-repeat}
 .hero.photo .bg{background-image:url(../img/fotos/dallas-skyline-noche.jpg);background-position:center 60%}
 .page-head.photo.casa .bg{background-image:url(../img/fotos/casa-terminada-01.jpg);background-position:center 62%}
+.page-head.photo.dfw .bg{background-image:url(../img/fotos/dfw-crecimiento-aereo.jpg);background-position:center 55%}
+.photo .cifra b{color:var(--bronce)}
+.photo .cifra span{color:#fff}
+.photo .cifra small{color:var(--acero)}
 .photo .label,.photo .lead{color:var(--acero)}
 .page-head.photo{padding:220px 0 110px}
 .photo .wrap{z-index:1}
@@ -476,6 +480,7 @@ body.home header:not(.solid):not(.open) .burger span::after{background:#fff}
 @media (max-width:760px){
   .hero.photo .bg{background-image:url(../img/fotos/dallas-skyline-noche-1000.jpg);background-position:30% 60%}
   .page-head.photo.casa .bg{background-image:url(../img/fotos/casa-terminada-01-1000.jpg)}
+  .page-head.photo.dfw .bg{background-image:url(../img/fotos/dfw-crecimiento-aereo-1000.jpg)}
   .hero.photo{min-height:92svh;padding-bottom:72px}
   .page-head.photo{padding:150px 0 72px}
 }

@@ -233,7 +233,8 @@ PERFILES = [
 ]
 page('por-que-dallas.html', 'Por qué Dallas–Fort Worth | PaTREEmonial Growth',
 'DFW sigue sumando habitantes, hogares y empleo. Por eso, elegir bien dónde y qué construir importa más que nunca.', f'''
-<section class="page-head">
+<section class="page-head photo dfw">
+  <div class="bg" aria-hidden="true"></div>
   <div class="wrap">
     <div class="split head-split">
       <div>

@@ -94,3 +94,5 @@ Estados: **igual**, **resumido**, **reescrito**, **agregado**, **quitado**.
 
 ## Pendiente de validar (abogado y fiscalista)
 Tabla de rutas, pasos de firma, recompra y ventana anual, y principios no negociables: vienen de la presentación, pero el manual (pág. 21 y 30) pide validación legal antes de publicar en el dominio real.
+
+- 17-dic-2026 · Foto aérea de crecimiento en DFW (enviada por el cliente) como encabezado de «Por qué Dallas» (`assets/img/fotos/dfw-crecimiento-aereo.jpg`). Pendiente confirmar origen y derechos de uso; parece imagen generada o de banco, no se presenta como proyecto propio.
