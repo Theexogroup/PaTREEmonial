@@ -52,7 +52,7 @@ Los textos marcados con ⚖️ dependen de validación legal o fiscal (manual, p
 | Le enviamos su reporte en la fecha acordada. Y le avisamos antes si algo cambia. | M19 | igual (dividido) |
 | Contenido del reporte: avance de obra (etapas), su participación (aportación y acciones), valor del proyecto por trimestre, próximo reporte con fecha | M25 maqueta de reporte trimestral | resumido |
 | Canales: llamada, correo o reunión presencial / WhatsApp y mensajes cortos, con sus descripciones | M20 perfiles «Tradicional» y «Profesional» | reescrito (sin nombres de perfil ni rangos de edad) |
-| Así le hablamos: Cálida / Clara / Puntual / Respetuosa con sus frases | M19 | igual (cambia «le explico» a «le explico» sin cambios) |
+| Así le hablamos: Cálida / Clara / Puntual / Respetuosa con sus frases | M19 | igual |
 
 ## Nosotros
 | Texto en la web | Original | Estado |
