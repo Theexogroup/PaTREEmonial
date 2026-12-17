@@ -392,7 +392,7 @@ RIESGOS = [
 ]
 page('proteccion.html', 'Protección | PaTREEmonial Growth',
 'Toda inversión inmobiliaria tiene riesgos. Los identificamos, los atendemos y se los comunicamos con la misma claridad que el rendimiento.', head('Protección', 'Proteger antes de crecer.',
-'Toda inversión inmobiliaria tiene riesgos. Los identificamos, los atendemos y se los comunicamos con la misma claridad que el rendimiento.') + f'''
+'Toda inversión inmobiliaria tiene riesgos. Los identificamos, los atendemos y se los comunicamos con la misma claridad que el rendimiento.', photo='reportes') + f'''
 <section>
   <div class="wrap">
     <div class="riesgos">
