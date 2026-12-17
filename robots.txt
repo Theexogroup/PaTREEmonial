@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /gracias
+Disallow: /herramientas/
+Sitemap: https://patreemonial.com/sitemap.xml
