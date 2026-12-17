@@ -22,14 +22,25 @@ I = {
  'ubicacion': '<path d="M12 20.5s-6.2-5.6-6.2-10.4a6.2 6.2 0 0 1 12.4 0c0 4.8-6.2 10.4-6.2 10.4z"/><circle class="d" cx="12" cy="10.1" r="2.2"/>',
  'proteccion': '<path d="M12 3.8 5.5 6.3v5c0 4.2 2.8 7.4 6.5 8.9 3.7-1.5 6.5-4.7 6.5-8.9v-5z"/><path class="d" d="m9.2 12 2 2 3.6-3.8"/>',
  'siguiente': '<circle cx="12" cy="12" r="8.2"/><path class="d" d="M8.6 12h6.6M12.6 9l3 3-3 3"/>',
+ 'aportacion': '<circle class="d" cx="12" cy="6.2" r="2.2"/><path class="d" d="M12 8.4v3"/><rect x="6.5" y="11.4" width="11" height="7.6" rx="1.2"/><path d="M10 15.2h4"/>',
+ 'sociedad': '<circle cx="9.3" cy="12" r="5"/><circle class="d" cx="14.7" cy="12" r="5"/>',
+ 'construccion': '<path d="M3.8 19.5h16.4M5.5 19.5v-6l4-3.4 4 3.4v6M16.5 19.5V5.5M14.5 5.5h4.5"/><path class="d" d="M18.5 5.5v3.2"/>',
+ 'recompra': '<path d="M18.6 9.2A7.2 7.2 0 1 0 19.2 13"/><path d="M19 4.6v4.6h-4.6"/><path class="d" d="m12 9.4 2.4 2.4-2.4 2.4-2.4-2.4z"/>',
+ 'info': '<circle cx="12" cy="12" r="8.2"/><path class="d" d="M12 11v5M12 8h.01"/>',
+ 'revision': '<path d="M15.5 9V5.3c0-.8-.7-1.5-1.5-1.5H6.5c-.8 0-1.5.7-1.5 1.5v13.4c0 .8.7 1.5 1.5 1.5h4M8 7.5h4.5M8 10.5h3"/><circle class="d" cx="15.5" cy="15" r="3.2"/><path class="d" d="m17.8 17.3 2.4 2.4"/>',
+ 'expediente': '<path d="M3.8 7V18c0 .8.7 1.5 1.5 1.5h13.4c.8 0 1.5-.7 1.5-1.5V9c0-.8-.7-1.5-1.5-1.5h-7L9.8 5.5H5.3c-.8 0-1.5.7-1.5 1.5zM13 12.3h4.2M13 15h4.2"/><circle class="d" cx="9" cy="12.3" r="1.5"/><path class="d" d="M6.6 16.2c.4-1.2 1.3-1.8 2.4-1.8s2 .6 2.4 1.8"/>',
+ 'mexdallas': '<circle cx="5.5" cy="17.5" r="1.6"/><path d="M7.1 17.5h1.5M10.4 17.5h1.5M13.7 17.5h1.3"/><path class="d" d="M18 18s-3.4-3-3.4-5.7a3.4 3.4 0 0 1 6.8 0C21.4 15 18 18 18 18z"/><circle class="d" cx="18" cy="12.3" r="1.1"/>',
+ 'reparto': '<circle cx="12" cy="5.5" r="2"/><path d="M12 7.5v4.5M12 12l-6 4.2M12 12v4.2M12 12l6 4.2"/><circle class="d" cx="6" cy="18" r="1.8"/><circle class="d" cx="12" cy="18" r="1.8"/><circle class="d" cx="18" cy="18" r="1.8"/>',
+ 'firma': '<path d="M4.5 19.5h7"/><path d="m14.8 4.8 3.4 3.4L9 17.4l-4.2.8.8-4.2z"/><circle class="d" cx="17.3" cy="16.5" r="2.4"/><circle class="d" cx="17.3" cy="16.5" r=".6"/>',
+ 'venta': '<path d="M5.5 20V4M5.5 5.5h12.5M16 5.5v2"/><rect x="11" y="7.5" width="9" height="7" rx="1"/><path class="d" d="m13.5 11 1.6 1.6 2.6-2.8"/>',
  'brote': '<path d="M12 20v-7.5M7 20h10"/><path class="d" d="M12 12.8c0-3.5 2.4-5.6 6-5.6 0 3.4-2.4 5.6-6 5.6zM12 14.5c0-2.6-1.9-4.3-4.8-4.3 0 2.6 1.9 4.3 4.8 4.3z"/>',
 }
 def ico(n, cls='ico'):
     return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true">{I[n]}</svg>'
 
 ROMBO = '<div class="filete" aria-hidden="true"><span></span><i></i><span></span></div>'
-NAV = [('index.html', 'Inicio'), ('como-funciona.html', 'Cómo funciona'), ('acompanamiento.html', 'Acompañamiento'), ('nosotros.html', 'Nosotros')]
-LEGAL = 'Documento informativo. No constituye oferta pública de valores ni garantía de rendimiento. Los resultados dependen de cada proyecto y no están garantizados.'
+NAV = [('index.html', 'Inicio'), ('metodo-tree.html', 'Método TREE®'), ('por-que-dallas.html', 'Por qué Dallas'), ('como-invertir.html', 'Cómo invertir'), ('proteccion.html', 'Protección'), ('nosotros.html', 'Nosotros')]
+LEGAL = 'Documento informativo. No constituye una oferta pública de valores ni asesoría fiscal, legal o de inversión. Toda inversión inmobiliaria implica riesgos, incluida la pérdida parcial o total del capital. En caso de diferencia, prevalece lo establecido en el Memorándum de Inversión, los contratos y los estatutos aplicables.'
 
 def url(f): return DOM + ('/' if f == 'index.html' else '/' + f.replace('.html', ''))
 
@@ -80,7 +91,7 @@ def page(fname, title, desc, body, noindex=False, abs_paths=False):
     <div class="fgrid">
       <div class="fbrand"><img src="{P}assets/logos/patreemonial-vertical-blanco.svg" alt="Patreemonial Growth" width="220" height="234" loading="lazy"><p class="lema">Raíces firmes, patrimonio que crece.</p></div>
       <div><h2 class="fh">Sitio</h2><ul>{''.join(f'<li><a href="{P}{h}">{t}</a></li>' for h, t in NAV[1:])}<li><a href="{P}contacto.html">Contacto</a></li></ul></div>
-      <div><h2 class="fh">Contacto</h2><ul><li><a href="{WA_LINK}" target="_blank" rel="noopener">WhatsApp {WA_NUM}</a></li><li><a href="{P}contacto.html">Agendar una llamada</a></li><li>México · Dallas, Texas</li></ul></div>
+      <div><h2 class="fh">Contacto</h2><ul><li><a href="tel:+524771579766">Teléfono +52 477 157 9766</a></li><li><a href="{WA_LINK}" target="_blank" rel="noopener">WhatsApp {WA_NUM}</a></li><li>México · Dallas–Fort Worth, Texas</li></ul></div>
     </div>
     <div class="member"><span>Miembro de</span><a href="https://theexogroup.com" target="_blank" rel="noopener" aria-label="EXO GROUP"><img src="{P}assets/img/aliados/exogroup-blanco.png" alt="EXO GROUP" width="112" height="70" loading="lazy"></a></div>
     <div class="legalnote"><p>{LEGAL}</p><div><p>© <span id="yr">2026</span> Patreemonial Growth</p><div class="fbottom-links"><a href="{P}aviso-privacidad.html">Aviso de privacidad</a><button type="button" data-cookie-settings>Configurar cookies</button></div></div></div>
@@ -97,126 +108,255 @@ def page(fname, title, desc, body, noindex=False, abs_paths=False):
 def head(label, h1, lead, extra=''):
     return f'<section class="page-head"><div class="wrap"><span class="label">{label}</span><h1>{h1}</h1><p class="lead">{lead}</p>{extra}</div></section>'
 
-def cta(t='Tómese el tiempo que necesite. Aquí resolvemos sus dudas.', l='Con gusto le explicamos cada paso, sin prisa: por llamada o por WhatsApp, como usted prefiera.'):
+def cta(t='Tómese el tiempo que necesite. Aquí resolvemos sus dudas.', l='Converse con nosotros por videollamada o en persona, como usted prefiera.'):
     return f'''<section class="on-dark cta"><div class="wrap"><h2 class="rv">{t}</h2><p class="lead rv">{l}</p><div class="ctas rv"><a href="contacto.html" class="btn btn-light">Agendar una llamada</a><a href="{WA_LINK}" target="_blank" rel="noopener" class="btn btn-ghost">Escribir por WhatsApp</a></div></div></section>'''
 
-FLUJO = [
- ('México', 'Usted compra acciones de una empresa mexicana.'),
- ('La empresa', 'La empresa invierte en Patreemonial LLC, que ejecuta los proyectos en Dallas.'),
- ('Dallas', 'Se compran terrenos y se construyen casas.'),
- ('Venta', 'Las casas se venden y se calcula la utilidad.'),
- ('Socios', 'Usted recibe su parte y su reporte.'),
+TEL = '+52 477 157 9766'
+TEL_LINK = 'tel:+524771579766'
+
+RECORRIDO = [
+ ('aportacion', 'Usted', 'aporta su capital'),
+ ('sociedad', 'SAPI mexicana o JV general', 'según dónde esté su dinero'),
+ ('expediente', 'LLC en Texas', 'administra el capital'),
+ ('construccion', 'Proyectos en DFW', 'compra, obra y venta'),
 ]
-def flujo():
-    return '<ol class="flujo">' + ''.join(f'<li class="rv{" fin" if i == 4 else ""}"><span class="n">{i+1} · {t}</span><p>{d}</p></li>' for i, (t, d) in enumerate(FLUJO)) + '</ol>'
+def recorrido():
+    return '<ol class="recorrido">' + ''.join(f'<li class="rv{" fin" if i == 3 else ""}"><span class="dot">{ico(a)}</span><h3>{t}</h3><p>{d}</p></li>' for i, (a, t, d) in enumerate(RECORRIDO)) + '</ol>'
+
+TREE = [
+ ('T', 'Transparencia', 'Usted sabe en todo momento dónde está su capital. Cada mes recibe un informe de avance, capital ejercido, inventario y ventas, y cada año participa en una reunión de resultados.'),
+ ('R', 'Respaldo', 'Su inversión tiene certeza jurídica. Desde México, usted es accionista de una SAPI mexicana y su aportación se formaliza ante notario. Desde Estados Unidos, su participación queda establecida en un contrato de JV con la LLC en Texas.'),
+ ('E', 'Estructura', 'Las mismas reglas aplican a todos. Su capital pasa de la SAPI mexicana a la LLC en Texas y de ahí a los proyectos en DFW. La utilidad es proporcional a lo que usted aporta, en ciclos de 12 meses.'),
+ ('E', 'Expansión', 'Su patrimonio crece en dólares, en uno de los mercados con mayor crecimiento de Estados Unidos. Cada año usted decide si mantiene, incrementa o retira su inversión.'),
+]
 
 # ================= INICIO =================
-page('index.html', 'Patreemonial Growth | Sea socio de vivienda en Dallas desde México',
-'Patreemonial Growth permite a personas en México ser socias de desarrollos de vivienda en Dallas, con montos accesibles y acompañamiento humano en cada paso.', f'''
+page('index.html', 'Patreemonial Growth | Raíces firmes, patrimonio que crece.',
+'Inversión en proyectos residenciales en Dallas–Fort Worth, desde México o desde Estados Unidos, con el Método TREE®: transparencia, respaldo, estructura y expansión.', f'''
 <section class="hero">
   <div class="wrap">
     <span class="label">Patreemonial Growth</span>
-    <h1>Sea socio de vivienda en Dallas desde México.</h1>
-    <p class="lead">Montos accesibles y acompañamiento humano en cada paso.</p>
-    <div class="ctas"><a href="contacto.html" class="btn btn-primary">Agendar una llamada</a><a href="{WA_LINK}" target="_blank" rel="noopener" class="btn btn-outline">Escribir por WhatsApp</a></div>
+    <h1>Raíces firmes, patrimonio que crece.</h1>
+    <p class="lead">Inversión en proyectos residenciales en Dallas–Fort Worth, desde México o desde Estados Unidos.</p>
+    <div class="ctas"><a href="contacto.html" class="btn btn-primary">Agendar una llamada</a><a href="metodo-tree.html" class="btn btn-outline">Conocer el Método TREE®</a></div>
   </div>
 </section>
 
 <section class="tight">
   <div class="wrap">
-    <div class="split">
-      <div>
-        <span class="label rv">Una firma patrimonial cercana</span>
-        <h2 class="rv">Raíces en México, crecimiento en Dallas.</h2>
-        <p class="lead rv">Abrimos la inversión inmobiliaria en Dallas a quien no alcanza a comprar una propiedad completa: usted entra como socio, con montos menores, y lo acompañamos en cada paso.</p>
-      </div>
-      <div class="promesa rv">
-        <span class="label">Nuestra promesa</span>
-        <p class="big">Eres socio, no cliente.</p>
-        <p>Usted participa como accionista y entiende cómo funciona desde adentro.</p>
-      </div>
+    <span class="label rv">Patreemonial en una página</span>
+    <h2 class="rv">Usted invierte en vivienda en Dallas–Fort Worth sin armar por su cuenta la empresa, los aliados ni la estructura.</h2>
+    <div class="cols3">
+      <div class="col rv"><span class="n">Qué es</span><p>Una plataforma que dirige capital de México y Estados Unidos hacia proyectos de vivienda en DFW, a través de una SAPI mexicana y una LLC en Texas.</p></div>
+      <div class="col rv"><span class="n">Para quién</span><p>Personas y empresas que quieren diversificar su patrimonio en dólares, pero no tienen el tiempo, los aliados o el capital para desarrollar solas.</p></div>
+      <div class="col rv"><span class="n">Cómo funciona</span><p>Usted aporta su capital. La LLC lo destina a proyectos de vivienda, desde la compra hasta la venta, y usted recibe su utilidad en proporción al capital que aportó.</p></div>
     </div>
   </div>
 </section>
 
 <section class="niebla">
   <div class="wrap">
-    <span class="label rv">Tres ideas que nos guían</span>
-    <h2 class="rv">Primero las raíces, después los frutos.</h2>
-    <div class="ideas">
-      <div class="idea rv"><h3>Raíces</h3><p>México, tierra firme, familia y herencia.</p></div>
-      <div class="idea verde rv"><h3>Crecimiento</h3><p>Dallas, construcción y valor que se desarrolla con el tiempo.</p></div>
-      <div class="idea rv"><h3>Sociedad</h3><p>El inversionista es accionista, no un número de cuenta.</p></div>
+    <span class="label rv">El recorrido de su capital</span>
+    <h2 class="rv">Su capital entra desde donde está, con las mismas reglas.</h2>
+    {recorrido()}
+    <div class="stats">
+      <div class="stat rv"><b>12 meses</b><p>de plazo, con decisión en cada aniversario.</p></div>
+      <div class="stat rv"><b>Cada mes</b><p>un informe de avance, más una reunión anual.</p></div>
+      <div class="stat rv"><b>2 rutas</b><p>de entrada: desde México o desde Estados Unidos.</p></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <span class="label rv">Cómo funciona</span>
-    <h2 class="rv">De su aportación en México a una casa en Dallas, en cinco pasos.</h2>
-    {flujo()}
-    <p class="rv more"><a class="link" href="como-funciona.html">Ver cómo funciona ser socio</a></p>
+    <div class="split">
+      <div>
+        <span class="label rv">Nuestra metodología</span>
+        <h2 class="rv">Método TREE®</h2>
+        <p class="lead rv">Antes de hablar de rendimiento, cuatro principios ordenan cómo se cuida su capital.</p>
+        <p class="rv more"><a class="link" href="metodo-tree.html">Conocer el método</a></p>
+      </div>
+      <ul class="tree-mini">
+        {''.join(f'<li class="rv{" verde" if i == 3 else ""}"><b>{l}</b><span>{t}</span></li>' for i, (l, t, _) in enumerate(TREE))}
+      </ul>
+    </div>
   </div>
 </section>
 
 <section class="tight">
   <div class="wrap">
     <div class="explore">
-      <a href="como-funciona.html" class="rv">{ico('casa')}<h3>Cómo funciona</h3><p>Qué significa ser socio y cómo se mueve su aportación.</p><span class="go">Conocer el modelo</span></a>
-      <a href="acompanamiento.html" class="rv">{ico('reporte')}<h3>Acompañamiento</h3><p>Reportes en la fecha acordada y un asesor que le explica cada paso.</p><span class="go">Ver acompañamiento</span></a>
-      <a href="nosotros.html" class="rv">{ico('socios')}<h3>Nosotros</h3><p>Una firma patrimonial cercana, con un árbol dentro del nombre.</p><span class="go">Conocernos</span></a>
+      <a href="por-que-dallas.html" class="rv">{ico('ubicacion')}<h3>Por qué Dallas</h3><p>Un mercado que crece y exige disciplina.</p><span class="go">Ver el mercado</span></a>
+      <a href="como-invertir.html" class="rv">{ico('firma')}<h3>Cómo invertir</h3><p>Dos rutas de entrada y su camino, paso a paso.</p><span class="go">Ver las rutas</span></a>
+      <a href="proteccion.html" class="rv">{ico('proteccion')}<h3>Protección</h3><p>Proteger antes de crecer: los riesgos y cómo los atendemos.</p><span class="go">Ver la protección</span></a>
     </div>
   </div>
 </section>
 {cta()}''')
 
-# ================= CÓMO FUNCIONA =================
-TERMINOS = [
- ('Empresa propia del proyecto', 'SPV'), ('Banco que presta', 'Lender'), ('Constructor', 'Builder'),
- ('Desembolso por avance de obra', 'Draw'), ('Capital aportado', 'Equity'), ('Análisis de viabilidad', 'Underwriting'),
- ('Orden de reparto', 'Waterfall'), ('Venta o salida', 'Exit'), ('Solicitud de aportación', 'Capital call'),
-]
-CLARO = [
- ('Los resultados dependen de cada proyecto y no están garantizados.', 'proteccion'),
- ('Su inversión está ligada a terrenos y viviendas reales en Dallas.', 'casa'),
- ('Nosotros nos encargamos del trámite y usted firma acompañado.', 'contrato'),
- ('Le explicamos qué documentos se necesitan; su asesor fiscal confirma su caso.', 'reporte'),
- ('Existe una política de recompra anual, con sus condiciones por escrito.', 'cita'),
- ('Cuando esté listo, le explicamos los siguientes pasos.', 'siguiente'),
-]
-page('como-funciona.html', 'Cómo funciona ser socio | Patreemonial Growth',
-'Usted compra acciones de una empresa mexicana. Esa empresa compra terrenos en Dallas. Así funciona ser socio de Patreemonial Growth.', head('Cómo funciona', '¿Qué significa ser socio?',
-'Usted compra acciones de una empresa mexicana. Esa empresa compra terrenos en Dallas.') + f'''
+# ================= MÉTODO TREE =================
+page('metodo-tree.html', 'Método TREE® | Patreemonial Growth',
+'Transparencia, Respaldo, Estructura y Expansión: los cuatro principios del Método TREE® que ordenan cómo se cuida su capital.', head('Nuestra metodología', 'Método TREE®',
+'Antes de hablar de rendimiento, cuatro principios ordenan cómo se cuida su capital.') + f'''
 <section>
   <div class="wrap">
-    <div class="split">
+    <div class="tree">
+      {''.join(f'<article class="rv{" verde" if i == 3 else ""}"><span class="letra" aria-hidden="true">{l}</span><h2>{t}</h2><p>{d}</p></article>' for i, (l, t, d) in enumerate(TREE))}
+    </div>
+  </div>
+</section>
+<section class="on-dark banda">
+  <div class="wrap">
+    <p class="rv">Primero se protege y se ordena; después se crece.</p>
+    <p class="big rv">Raíces antes que frutos.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <span class="label rv">El recorrido de su capital</span>
+    <h2 class="rv">Las mismas reglas, desde México o desde Estados Unidos.</h2>
+    {recorrido()}
+    <p class="rv more"><a class="link" href="como-invertir.html">Ver las dos rutas de entrada</a></p>
+  </div>
+</section>
+{cta()}''')
+
+# ================= POR QUÉ DALLAS =================
+CONDADOS = [('Rockwall', 29.9), ('Collin', 28.7), ('Ellis', 28.5), ('Wise', 27.7), ('Johnson', 26.0), ('Parker', 23.9)]
+PERFILES = [
+ ('casa', 'El rentista', 'Desde México', 'Vive de sus rentas y sigue comprando preventas, aunque cada vez le rindan menos.', 'Cambiar el flujo mensual por un mejor rendimiento anual, en dólares y en un mercado de menor riesgo.'),
+ ('socios', 'El ejecutivo', 'Desde México', 'Tiene un puesto alto y poco tiempo. Su patrimonio ha ganado plusvalía, pero esa plusvalía no le genera flujo mientras no venda.', 'Que su patrimonio trabaje sin descuidar su carrera, a través de una empresa que ya resolvió el camino.'),
+ ('ubicacion', 'El empresario', 'Desde Estados Unidos', 'Ve crecer la ciudad todos los días, pero su negocio lo absorbe, y armar aliados financieros y de construcción le tomaría años.', 'Participar en proyectos de vivienda sin poner todo el capital ni construir la red desde cero.'),
+]
+page('por-que-dallas.html', 'Por qué Dallas–Fort Worth | Patreemonial Growth',
+'DFW sigue sumando habitantes, hogares y empleo. Por eso, elegir bien dónde y qué construir importa más que nunca.', f'''
+<section class="page-head">
+  <div class="wrap">
+    <div class="split head-split">
       <div>
-        <span class="label rv">Raíces antes que frutos</span>
-        <h2 class="rv">Primero proteger y estructurar, después crecer.</h2>
+        <span class="label">Por qué Dallas–Fort Worth</span>
+        <h1>Un mercado que crece y exige disciplina.</h1>
+        <p class="lead">DFW sigue sumando habitantes, hogares y empleo. Por eso, elegir bien dónde y qué construir importa más que nunca.</p>
       </div>
-      <div class="pt">
-        <p class="lead rv">Las raíces son la estructura legal, la protección y el análisis previo; los frutos, el rendimiento. Usted participa como accionista y entiende cómo funciona desde adentro.</p>
-      </div>
+      <div class="cifra"><b>558</b><span>personas nuevas cada día</span><small>203,786 habitantes más en un año</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="label rv">Más empleo, más hogares</span>
+    <h2 class="rv">Lo que usted ve crecer en la calle, las cifras lo confirman.</h2>
+    <div class="stats four">
+      <div class="stat rv"><b>8.48 M</b><p>habitantes en el área metropolitana en 2025, frente a 7.25 M en 2016.</p></div>
+      <div class="stat rv"><b>4.35 M</b><p>empleos, <em class="up">+23.6%</em> desde 2016.</p></div>
+      <div class="stat rv"><b>3.01 M</b><p>hogares en 2024, <em class="up">+22.9%</em> desde 2016.</p></div>
+      <div class="stat rv"><b>1 de 3</b><p>nuevos texanos llegó a DFW entre 2020 y 2025.</p></div>
     </div>
   </div>
 </section>
 
 <section class="niebla">
   <div class="wrap">
-    <span class="label rv">El flujo del dinero</span>
-    <h2 class="rv">Cinco pasos, de México a Dallas y de regreso a usted.</h2>
-    {flujo()}
-    <p class="small rv nota">Esquema informativo. Los términos de cada proyecto se documentan por escrito.</p>
+    <div class="split">
+      <div class="rv">
+        <h2 class="h3">Hacia dónde va</h2>
+        <p class="small">Crecimiento de población por condado, 2020–2026</p>
+        <ul class="barras">
+          {''.join(f'<li><span>{c}</span><i><s style="width:{v/29.9*100:.1f}%"></s></i><b>{v:.1f}%</b></li>' for c, v in CONDADOS)}
+        </ul>
+      </div>
+      <div class="rv balance">
+        <h2 class="h3">Un mercado más balanceado</h2>
+        <dl>
+          <div><dt>Inventario de vivienda</dt><dd><span>2016: 1.8 meses</span><b>oct. 2026: 4.6 meses</b></dd></div>
+          <div><dt>Precio mediano de venta</dt><dd><span>2016: US$232K</span><b>oct. 2026: US$379K</b></dd></div>
+        </dl>
+        <p>Ya no basta con construir: hay que validar la demanda, la competencia y el precio de venta de cada zona.</p>
+      </div>
+    </div>
+    <p class="small fuentes rv">Fuentes: Census Bureau, NCTCOG, BLS, ACS, Texas REALTORS® (oct. 2026) y TRERC. La región prevé cerca de 10 millones de habitantes hacia 2035 (previsión de NCTCOG, con otra delimitación geográfica).</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <span class="label rv">Hablamos con claridad</span>
-    <h2 class="rv">Si una frase no se sostiene en el contrato, no la decimos.</h2>
-    <div class="claro">
-      {''.join(f'<div class="rv">{ico(i)}<p>{t}</p></div>' for t, i in CLARO)}
+    <span class="label rv">La oportunidad</span>
+    <h2 class="rv">Hay capital y hay interés. Falta la estructura.</h2>
+    <p class="lead rv">Muchas personas quieren invertir en Estados Unidos. Lo que les falta no es dinero, sino el conocimiento, el tiempo y los aliados para hacerlo con orden.</p>
+    <div class="dominar rv"><span class="small">Invertir en vivienda en Texas exige dominar</span><ul><li>Terrenos</li><li>Permisos</li><li>Constructores</li><li>Bancos que prestan</li><li>Mercado de venta</li></ul><span class="small">Sin ese conocimiento, quien invierte asume riesgos que no alcanza a ver.</span></div>
+    <div class="perfiles">
+      {''.join(f'<article class="rv"><div class="pf-h">{ico(i)}<div><h3>{t}</h3><span>{o}</span></div></div><p>{d}</p><div class="pf-b"><b>Busca</b><p>{b}</p></div></article>' for i, t, o, d, b in PERFILES)}
+    </div>
+  </div>
+</section>
+{ROMBO}
+{cta('Patreemonial pone la estructura; usted decide cuánto sembrar.')}''')
+
+# ================= CÓMO INVERTIR =================
+RUTAS = [
+ ('Quién puede entrar', 'Persona física o moral', 'Persona física o LLC'),
+ ('Cómo participa', 'Accionista de una SAPI mexicana', 'Socio mediante un JV general con la LLC en Texas'),
+ ('Formalización', 'Acciones ante notario', 'Contrato de JV'),
+]
+PASOS_MX = [('info', 'Conozca el proyecto', 'Presentación y Memorándum de Inversión.'), ('expediente', 'Valide sus datos', 'Identificación, origen de recursos y aviso de riesgos.'), ('contrato', 'Firme sus contratos', 'Suscripción de acciones y pacto de accionistas.'), ('firma', 'Aporte ante notario', 'Cheque de caja; único paso presencial.'), ('venta', 'Reciba sus acciones', 'Registro como accionista y constancia.')]
+PASOS_US = [('info', 'Conozca el proyecto', 'Presentación y Memorándum de Inversión.'), ('expediente', 'Valide sus datos', 'Identificación y origen de recursos.'), ('contrato', 'Firme el JV', 'Contrato con la LLC en Texas.'), ('aportacion', 'Aporte su capital', 'Y reciba la constancia de su participación.')]
+def pasos(lst):
+    return '<ol class="pasos">' + ''.join(f'<li class="rv">{ico(i)}<h3><span>{n+1}.</span> {t}</h3><p>{d}</p></li>' for n, (i, t, d) in enumerate(lst)) + '</ol>'
+SIGLAS = [('SAPI', 'Sociedad anónima promotora de inversión: la empresa mexicana de la que usted es accionista.'), ('JV', 'Joint venture o coinversión: el contrato con el que participa desde Estados Unidos.'), ('LLC', 'Limited liability company: la empresa en Texas que administra el capital.'), ('DFW', 'Dallas–Fort Worth, el área metropolitana donde están los proyectos.')]
+page('como-invertir.html', 'Cómo invertir | Patreemonial Growth',
+'Dos rutas de entrada, desde México o desde Estados Unidos, con las mismas reglas. Conozca su camino paso a paso y el ciclo de 12 meses.', head('Dos rutas de entrada', 'Su capital entra desde donde está.',
+'Usted puede invertir desde México o desde Estados Unidos. En ambos casos aplican las mismas reglas.') + f'''
+<section>
+  <div class="wrap">
+    <div class="rutas rv" role="table" aria-label="Comparación de las dos rutas de entrada">
+      <div class="rh" role="row"><span role="columnheader"></span><div role="columnheader"><small>Si su dinero está en México</small><h2>Ruta México</h2></div><div role="columnheader"><small>Si su dinero está en Estados Unidos</small><h2>Ruta Estados Unidos</h2></div></div>
+      {''.join(f'<div class="rr" role="row"><b role="rowheader">{a}</b><span role="cell">{b}</span><span role="cell">{c}</span></div>' for a, b, c in RUTAS)}
+    </div>
+    <div class="igual rv">
+      <h2 class="h3">Igual en ambas rutas</h2>
+      <div>
+        <p>{ico('construccion')}<span><b>Su capital trabaja en</b>El portafolio de proyectos residenciales en DFW.</span></p>
+        <p>{ico('reparto')}<span><b>Reparto</b>Proporcional al capital aportado.</span></p>
+        <p>{ico('cita')}<span><b>Plazo</b>12 meses, con decisión anual.</span></p>
+        <p>{ico('reporte')}<span><b>Información</b>Informe mensual y reunión anual (asamblea en la ruta México).</span></p>
+      </div>
+    </div>
+    <p class="small rv nota">El tratamiento fiscal depende de su situación particular; le recomendamos confirmarlo con su asesor fiscal.</p>
+  </div>
+</section>
+
+<section class="niebla">
+  <div class="wrap">
+    <span class="label rv">Su camino y sus frutos</span>
+    <h2 class="rv">Su camino, paso a paso.</h2>
+    <p class="lead rv">Invertir sigue un proceso formal y un ciclo anual que usted conoce desde el primer día.</p>
+    <h3 class="sub rv">Desde México</h3>
+    {pasos(PASOS_MX)}
+    <h3 class="sub rv">Desde Estados Unidos</h3>
+    {pasos(PASOS_US)}
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="label rv">El ciclo de 12 meses</span>
+        <h2 class="rv">Cada año, usted decide qué hacer con sus frutos.</h2>
+        <p class="lead rv">Su capital trabaja 12 meses sin retiros, contados desde el día de su aportación. Al cumplirse el año, usted decide:</p>
+        <div class="decide">
+          <div class="rv">{ico('venta')}<h3>Mantener</h3><p>Conserva su participación.</p></div>
+          <div class="rv">{ico('aportacion')}<h3>Incrementar</h3><p>Aporta más capital.</p></div>
+          <div class="rv">{ico('recompra')}<h3>Salir</h3><p>Pide la recompra, sujeta a recursos.</p></div>
+        </div>
+      </div>
+      <div class="reparte rv">
+        {ico('brote')}
+        <h2 class="h3">Cómo se reparte la utilidad</h2>
+        <p>Proporcional al capital que usted aporta, calculada sobre 12 meses.</p>
+        <p class="small">Los resultados dependen de cada proyecto y no están garantizados. El resultado real puede ser mayor o menor, e incluso puede haber pérdida.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -226,71 +366,60 @@ page('como-funciona.html', 'Cómo funciona ser socio | Patreemonial Growth',
     <div class="split">
       <div>
         <span class="label rv">Términos en español</span>
-        <h2 class="rv">Sin siglas ni anglicismos sin explicar.</h2>
-        <p class="lead rv">Estas son las palabras que usamos y su equivalente en inglés, por si las encuentra en algún documento.</p>
+        <h2 class="rv">Sin siglas sin explicar.</h2>
+        <p class="lead rv">Las siglas que encontrará en este sitio y en sus documentos.</p>
       </div>
-      <dl class="terminos rv">
-        {''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in TERMINOS)}
+      <dl class="terminos siglas rv">
+        {''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in SIGLAS)}
       </dl>
     </div>
   </div>
 </section>
-{ROMBO}
-{cta('Cuando esté listo, le explicamos los siguientes pasos.')}''')
+{cta('Cuando esté listo, le explicamos los siguientes pasos.', 'Reciba el Memorándum de Inversión del proyecto vigente y analícelo con calma.')}''')
 
-# ================= ACOMPAÑAMIENTO =================
-page('acompanamiento.html', 'Acompañamiento a socios | Patreemonial Growth',
-'Reportes en la fecha acordada, avisos antes de cualquier cambio y un asesor que le explica cada paso, por llamada, correo o WhatsApp.', head('Acompañamiento', 'Un asesor de confianza que le explica con paciencia.',
-'Con gusto le explicamos cada paso, sin prisa. Trato de usted, español sencillo y una idea a la vez.') + f'''
+# ================= PROTECCIÓN =================
+RIESGOS = [
+ ('venta', 'Precio de venta menor', 'Comparables de mercado (CMA) conservadores y escenarios negativos antes de invertir.'),
+ ('construccion', 'Sobrecostos', 'Presupuesto con contingencia y aprobación de cambios.'),
+ ('cita', 'Retrasos en permisos, obra o venta', 'Revisión de permisos antes de comprar, calendario y seguimiento constante.'),
+ ('ubicacion', 'Concentración', 'Portafolio con varios proyectos, no una sola casa.'),
+ ('recompra', 'Liquidez', 'El plazo de 12 meses se explica desde el inicio. La salida se solicita en la ventana anual y depende de la disponibilidad de recursos.'),
+ ('mexdallas', 'Tipo de cambio y fiscal', 'Revisión con asesores en México y Estados Unidos.'),
+]
+page('proteccion.html', 'Protección | Patreemonial Growth',
+'Toda inversión inmobiliaria tiene riesgos. Los identificamos, los atendemos y se los comunicamos con la misma claridad que el rendimiento.', head('Protección', 'Proteger antes de crecer.',
+'Toda inversión inmobiliaria tiene riesgos. Los identificamos, los atendemos y se los comunicamos con la misma claridad que el rendimiento.') + f'''
 <section>
   <div class="wrap">
-    <div class="split">
-      <div>
-        <span class="label rv">Su reporte</span>
-        <h2 class="rv">Le enviamos su reporte en la fecha acordada.</h2>
-        <p class="lead rv">Y le avisamos antes si algo cambia. Cada reporte muestra, en una sola vista, cómo va el proyecto y cuál es su participación.</p>
-      </div>
-      <ul class="reporte rv">
-        <li>{ico('casa')}<div><h3>Avance de obra</h3><p>Etapas del proyecto: compra del terreno, permisos y cimentación, estructura y techos, acabados y venta.</p></div></li>
-        <li>{ico('socios')}<div><h3>Su participación</h3><p>Su aportación y sus acciones.</p></div></li>
-        <li>{ico('reporte')}<div><h3>Valor del proyecto por trimestre</h3><p>Una gráfica sencilla para comparar cada trimestre.</p></div></li>
-        <li>{ico('cita')}<div><h3>Próximo reporte</h3><p>Siempre con su fecha acordada.</p></div></li>
-      </ul>
+    <div class="riesgos">
+      {''.join(f'<div class="rv">{ico(i)}<div><h2 class="h3">{t}</h2><p>{d}</p></div></div>' for i, t, d in RIESGOS)}
     </div>
   </div>
 </section>
 
 <section class="niebla">
   <div class="wrap">
-    <span class="label rv">Como usted prefiera</span>
-    <h2 class="rv">El mismo mensaje, por el canal que le acomode.</h2>
-    <div class="canales">
-      <div class="canal rv">
-        <h3>Llamada, correo o reunión presencial</h3>
-        <p>Un trato pausado, con ejemplos de terrenos y casas. Estados de cuenta y reportes de forma tradicional, sin exigirle apps ni contraseñas.</p>
-        <div class="icos">{ico('llamada')}{ico('contrato')}{ico('ubicacion')}</div>
-      </div>
-      <div class="canal rv">
-        <h3>WhatsApp y mensajes cortos</h3>
-        <p>Directo y amable, siempre con el siguiente paso y su fecha. Audios de menos de un minuto y nada de llamadas sorpresa en horario laboral.</p>
-        <div class="icos">{ico('mensaje')}{ico('cita')}{ico('siguiente')}</div>
-      </div>
-    </div>
+    <span class="label rv">Información constante</span>
+    <h2 class="rv">Usted sabe en todo momento dónde está su capital.</h2>
+    <ol class="meses rv" aria-label="Meses del ciclo">
+      {''.join(f'<li{" class=\"fin\"" if m == 12 else ""}>{m}</li>' for m in range(1, 13))}
+    </ol>
+    <div class="meses-leyenda rv"><p><b>Cada mes:</b> avance de obra, capital ejercido, inventario y ventas.</p><p><b class="bt">Mes 12:</b> reunión de resultados y su decisión.</p></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <span class="label rv">Así le hablamos</span>
-    <h2 class="rv">Cálidos, claros, puntuales y respetuosos.</h2>
-    <div class="voz">
-      <div class="rv"><h3>Cálida</h3><p>«Con gusto le explico cada paso, sin prisa.»</p></div>
-      <div class="rv"><h3>Clara</h3><p>«Usted compra acciones de una empresa mexicana. Esa empresa compra terrenos en Dallas.»</p></div>
-      <div class="rv"><h3>Puntual</h3><p>«Le enviamos su reporte en la fecha acordada y le avisamos antes si algo cambia.»</p></div>
-      <div class="rv"><h3>Respetuosa</h3><p>«Tómese el tiempo que necesite. Aquí resolvemos sus dudas.»</p></div>
+    <span class="label rv">Principios no negociables</span>
+    <h2 class="rv">Lo que no cambia, sea cual sea el proyecto.</h2>
+    <div class="principios">
+      <div class="rv">{ico('proteccion')}<p>Nunca llamamos «garantizado» a un rendimiento que depende del proyecto.</p></div>
+      <div class="rv">{ico('revision')}<p>No aprobamos un proyecto sin modelar escenarios negativos de precio y plazo.</p></div>
+      <div class="rv">{ico('expediente')}<p>El capital se usa solo en los proyectos y se reporta con trazabilidad.</p></div>
     </div>
   </div>
 </section>
+{ROMBO}
 {cta()}''')
 
 # ================= NOSOTROS =================
@@ -300,8 +429,8 @@ page('nosotros.html', 'Nosotros | Patreemonial Growth',
 <section>
   <div class="wrap">
     <dl class="esencia">
+      <div class="rv"><dt>Promesa</dt><dd>Eres socio, no cliente. Usted participa como accionista y entiende cómo funciona desde adentro.</dd></div>
       <div class="rv"><dt>Propósito</dt><dd>Abrir la inversión inmobiliaria en Dallas a quien no alcanza a comprar una propiedad completa.</dd></div>
-      <div class="rv"><dt>Lo que nos distingue</dt><dd>Acceso al mercado de Dallas con montos menores y entrada como socio.</dd></div>
       <div class="rv"><dt>Nuestros valores</dt><dd>Transparencia, comunicación, experiencia y solidez.</dd></div>
       <div class="rv"><dt>Cómo trabajamos</dt><dd>De forma amigable, cálida y respetuosa; puntuales con reportes y entrega de utilidades.</dd></div>
     </dl>
@@ -335,27 +464,45 @@ page('nosotros.html', 'Nosotros | Patreemonial Growth',
 </section>
 
 <section class="niebla">
+  <div class="wrap">
+    <span class="label rv">Así le hablamos</span>
+    <h2 class="rv">Cálidos, claros, puntuales y respetuosos.</h2>
+    <div class="voz">
+      <div class="rv"><h3>Cálida</h3><p>«Con gusto le explico cada paso, sin prisa.»</p></div>
+      <div class="rv"><h3>Clara</h3><p>«Usted compra acciones de una empresa mexicana. Esa empresa compra terrenos en Dallas.»</p></div>
+      <div class="rv"><h3>Puntual</h3><p>«Le enviamos su reporte en la fecha acordada y le avisamos antes si algo cambia.»</p></div>
+      <div class="rv"><h3>Respetuosa</h3><p>«Tómese el tiempo que necesite. Aquí resolvemos sus dudas.»</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
   <div class="wrap quote">
     {ROMBO}
-    <p class="big rv">Lo que construye hoy, lo heredan los suyos.</p>
-    <p class="small rv">Patreemonial Growth es la marca. Los proyectos en Dallas los ejecuta Patreemonial LLC.</p>
+    <p class="big rv">Un patrimonio no se mide por un solo año, sino por lo que deja a su familia.</p>
+    <p class="small rv">Patreemonial Growth es la marca. Los proyectos en Dallas–Fort Worth los ejecuta Patreemonial LLC.</p>
   </div>
 </section>
 {cta()}''')
 
 # ================= CONTACTO =================
 page('contacto.html', 'Contacto | Patreemonial Growth',
-'Agende una llamada o escríbanos por WhatsApp. Con gusto le explicamos cada paso para ser socio de vivienda en Dallas desde México.', f'''
+'Converse con nosotros por videollamada o en persona. Reciba el Memorándum de Inversión del proyecto vigente y decida con información.', f'''
 <section class="page-head contact-head">
   <div class="wrap">
     <div class="split">
       <div>
-        <span class="label">Contacto</span>
+        <span class="label">Su siguiente paso</span>
         <h1>Cuando esté listo, le explicamos los siguientes pasos.</h1>
-        <p class="lead">Tómese el tiempo que necesite. Déjenos sus datos y un asesor le escribe para acordar una llamada.</p>
+        <p class="lead">Tómese el tiempo que necesite. Déjenos sus datos y un asesor le escribe para acordar una conversación.</p>
+        <ol class="siguiente">
+          <li>{ico('llamada')}<div><h2 class="h3">Converse con nosotros</h2><p>Por videollamada o en persona, como usted prefiera.</p></div></li>
+          <li>{ico('revision')}<div><h2 class="h3">Revise el proyecto</h2><p>Reciba el Memorándum de Inversión del proyecto vigente.</p></div></li>
+          <li>{ico('siguiente')}<div><h2 class="h3">Decida con información</h2><p>Analícelo con calma y, si lo desea, con su asesor fiscal.</p></div></li>
+        </ol>
         <div class="cinfo">
+          <a href="{TEL_LINK}"><span>Teléfono</span><b>{TEL}</b></a>
           <a href="{WA_LINK}" target="_blank" rel="noopener"><span>WhatsApp</span><b>{WA_NUM}</b></a>
-          <div><span>Dónde estamos</span><b>México · Dallas, Texas</b></div>
         </div>
       </div>
       <form class="form" id="leadForm" novalidate>
@@ -381,7 +528,7 @@ page('contacto.html', 'Contacto | Patreemonial Growth',
 
 # ================= AVISO DE PRIVACIDAD (en preparación) =================
 page('aviso-privacidad.html', 'Aviso de privacidad | Patreemonial Growth', 'Aviso de privacidad de Patreemonial Growth.',
-head('Legal', 'Aviso de privacidad', 'Estamos preparando el aviso de privacidad completo de Patreemonial Growth. Mientras tanto, si tiene dudas sobre el uso de sus datos, escríbanos por WhatsApp.') + f'''
+head('Legal', 'Aviso de privacidad', 'Estamos preparando el aviso de privacidad completo de Patreemonial Growth. Mientras tanto, si tiene dudas sobre el uso de sus datos, escríbanos por WhatsApp.') + '''
 <section>
   <div class="wrap legal-doc" id="cookies">
     <h2>Cookies y tecnologías similares</h2>
@@ -396,14 +543,14 @@ page('gracias.html', 'Gracias | Patreemonial Growth', 'Recibimos su solicitud.',
   <div class="wrap narrow">
     <span class="label">Solicitud recibida</span>
     <h1>Gracias, recibimos sus datos.</h1>
-    <p class="lead">Un asesor de Patreemonial Growth le escribirá por WhatsApp o correo electrónico para acordar una llamada. Tómese el tiempo que necesite.</p>
+    <p class="lead">Un asesor de Patreemonial Growth le escribirá por WhatsApp o correo electrónico para acordar una conversación. Tómese el tiempo que necesite.</p>
     {ROMBO}
-    <div class="ctas"><a href="index.html" class="btn btn-primary">Volver al inicio</a><a href="como-funciona.html" class="btn btn-outline">Ver cómo funciona</a><a href="{WA_LINK}" target="_blank" rel="noopener" class="btn btn-outline">Escribir por WhatsApp</a></div>
+    <div class="ctas"><a href="index.html" class="btn btn-primary">Volver al inicio</a><a href="metodo-tree.html" class="btn btn-outline">Conocer el Método TREE®</a><a href="{WA_LINK}" target="_blank" rel="noopener" class="btn btn-outline">Escribir por WhatsApp</a></div>
   </div>
 </section>''', noindex=True)
 
 # ================= 404 =================
-page('404.html', 'Página no encontrada | Patreemonial Growth', 'La página que busca no existe.', f'''
+page('404.html', 'Página no encontrada | Patreemonial Growth', 'La página que busca no existe.', '''
 <section class="page-head solo">
   <div class="wrap narrow">
     <span class="label">Error 404</span>
@@ -413,7 +560,6 @@ page('404.html', 'Página no encontrada | Patreemonial Growth', 'La página que 
   </div>
 </section>''', noindex=True, abs_paths=True)
 
-# ================= SITEMAP =================
-urls = ['index.html', 'como-funciona.html', 'acompanamiento.html', 'nosotros.html', 'contacto.html', 'aviso-privacidad.html']
+urls = ['index.html', 'metodo-tree.html', 'por-que-dallas.html', 'como-invertir.html', 'proteccion.html', 'nosotros.html', 'contacto.html', 'aviso-privacidad.html']
 open(ROOT + 'sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{url(u)}</loc></url>\n' for u in urls) + '</urlset>\n')
 print('ok')
