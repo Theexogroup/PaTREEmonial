@@ -102,3 +102,4 @@ Tabla de rutas, pasos de firma, recompra y ventana anual, y principios no negoci
 - 17-dic-2026 · Los documentos internos se movieron a `interno/` y, junto con `herramientas/`, quedan bloqueados en el sitio público (404) mediante `functions/_middleware.js`.
 - 17-dic-2026 · Por decisión del cliente, el aviso de privacidad se publica sin razón social ni domicilio; correo de privacidad: patreemonial@gmail.com. Pendiente agregarlos (lo exige la ley) y validación legal.
 - 17-dic-2026 · A pedido del cliente, el botón flotante de WhatsApp es un círculo verde (no el cuadro redondeado de PerPHect), para distinguir las marcas.
+- 17-dic-2026 · Cambio de WhatsApp a pedido del cliente: +52 55 8867 3288 → +52 477 157 9766 (mismo número que el teléfono). Botón flotante, pie, Contacto, mensajes del formulario.

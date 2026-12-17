@@ -3,7 +3,7 @@
 /* ===== Formulario =====
    Se procesa en Cloudflare Pages Functions (/api/contacto) con Resend y Turnstile.
    La Site Key de Turnstile es pública. */
-const WA_NUMBER = "525588673288";
+const WA_NUMBER = "524771579766";
 const TURNSTILE_SITEKEY = "0x4AAAAAAG0sCs7DICJvdvfD";
 const TURNSTILE_ACTION = "patreemonial_contact";
 
@@ -110,7 +110,7 @@ function initForm() {
     } catch (err) {
       resetWidget();
       btn.disabled = false; btn.textContent = btnText;
-      say((err && err.message ? err.message : 'No se pudo enviar su solicitud.') + ' También puede escribirnos por WhatsApp al +52 55 8867 3288.', true);
+      say((err && err.message ? err.message : 'No se pudo enviar su solicitud.') + ' También puede escribirnos por WhatsApp al +52 477 157 9766.', true);
     }
   });
 }

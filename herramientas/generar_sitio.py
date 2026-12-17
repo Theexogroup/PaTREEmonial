@@ -6,8 +6,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 DOM = 'https://patreemonial.com'
 def _v(f): return hashlib.md5(open(ROOT + f, 'rb').read()).hexdigest()[:8]
 
-WA_NUM = '+52 55 8867 3288'
-WA_LINK = 'https://wa.me/525588673288?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20PaTREEmonial'
+WA_NUM = '+52 477 157 9766'
+WA_LINK = 'https://wa.me/524771579766?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20PaTREEmonial'
 IG_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>'
 FB_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg>'
 SOCIAL = ('<div class="social"><a href="https://www.instagram.com/patreemonial" target="_blank" rel="noopener" aria-label="Instagram de PaTREEmonial">' + IG_SVG + '</a>'
