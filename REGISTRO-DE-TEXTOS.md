@@ -8,6 +8,7 @@ Estados: **igual**, **resumido**, **reescrito**, **agregado**, **quitado**.
 - Mensaje de WhatsApp: «Hola, quiero información de PaTREEmonial».
 - Banderas de México y Estados Unidos en la tabla de rutas.
 - El logo del pie lleva al inicio.
+- Fotos: horizonte de Dallas de noche como portada del inicio y casa terminada en el encabezado de «Cómo invertir», con capa azul marino al 70% (manual, pág. 18). Pendiente confirmar origen y derechos de uso (ver mensaje al cliente).
 
 ## Todo el sitio
 | Texto en la web | Fuente | Estado |

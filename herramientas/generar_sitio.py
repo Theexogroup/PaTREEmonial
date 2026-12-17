@@ -44,7 +44,7 @@ LEGAL = 'Documento informativo. No constituye una oferta pública de valores ni 
 
 def url(f): return DOM + ('/' if f == 'index.html' else '/' + f.replace('.html', ''))
 
-def page(fname, title, desc, body, noindex=False, abs_paths=False):
+def page(fname, title, desc, body, noindex=False, abs_paths=False, home=False):
     P = '/' if abs_paths else ''
     links = ''.join(f'<a href="{P}{h}"{" class=\"active\" aria-current=\"page\"" if h == fname else ""}>{t}</a>' for h, t in NAV)
     cta_active = ' active' if fname == 'contacto.html' else ''
@@ -74,11 +74,11 @@ def page(fname, title, desc, body, noindex=False, abs_paths=False):
 <link rel="preload" href="/assets/fonts/sourcesans3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{P}assets/css/styles.css?v={_v('assets/css/styles.css')}">
 </head>
-<body>
+<body{' class="home"' if home else ''}>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="{P}index.html" aria-label="PaTREEmonial Growth, inicio"><img src="{P}assets/logos/patreemonial-simbolo-color.svg" alt="PaTREEmonial Growth" width="54" height="61"></a>
+    <a class="brand" href="{P}index.html" aria-label="PaTREEmonial Growth, inicio"><img class="dark" src="{P}assets/logos/patreemonial-simbolo-color.svg" alt="PaTREEmonial Growth" width="54" height="61"><img class="light" src="{P}assets/logos/patreemonial-simbolo-blanco.svg" alt="PaTREEmonial Growth" width="54" height="61"></a>
     <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
     <nav class="menu" id="menu" aria-label="Principal">{links}<a href="{P}contacto.html" class="btn btn-primary{cta_active}">Agendar una llamada</a></nav>
   </div>
@@ -105,7 +105,9 @@ def page(fname, title, desc, body, noindex=False, abs_paths=False):
 '''
     open(ROOT + fname, 'w').write(html)
 
-def head(label, h1, lead, extra=''):
+def head(label, h1, lead, extra='', photo=''):
+    if photo:
+        return f'<section class="page-head photo {photo}"><div class="bg" aria-hidden="true"></div><div class="wrap"><span class="label">{label}</span><h1>{h1}</h1><p class="lead">{lead}</p>{extra}</div></section>'
     return f'<section class="page-head"><div class="wrap"><span class="label">{label}</span><h1>{h1}</h1><p class="lead">{lead}</p>{extra}</div></section>'
 
 def cta(t='Tómese el tiempo que necesite. Aquí resolvemos sus dudas.', l='Converse con nosotros por videollamada o en persona, como usted prefiera.'):
@@ -133,12 +135,13 @@ TREE = [
 # ================= INICIO =================
 page('index.html', 'PaTREEmonial Growth | Raíces firmes, patrimonio que crece.',
 'Inversión en proyectos residenciales en Dallas–Fort Worth, desde México o desde Estados Unidos, con el Método TREE®: transparencia, respaldo, estructura y expansión.', f'''
-<section class="hero">
+<section class="hero photo">
+  <div class="bg" aria-hidden="true"></div>
   <div class="wrap">
     <span class="label">PaTREEmonial Growth</span>
     <h1>Raíces firmes, patrimonio que crece.</h1>
     <p class="lead">Inversión en proyectos residenciales en Dallas–Fort Worth, desde México o desde Estados Unidos.</p>
-    <div class="ctas"><a href="contacto.html" class="btn btn-primary">Agendar una llamada</a><a href="metodo-tree.html" class="btn btn-outline">Conocer el Método TREE®</a></div>
+    <div class="ctas"><a href="contacto.html" class="btn btn-light">Agendar una llamada</a><a href="metodo-tree.html" class="btn btn-ghost">Conocer el Método TREE®</a></div>
   </div>
 </section>
 
@@ -192,7 +195,7 @@ page('index.html', 'PaTREEmonial Growth | Raíces firmes, patrimonio que crece.'
     </div>
   </div>
 </section>
-{cta()}''')
+{cta()}''', home=True)
 
 # ================= MÉTODO TREE =================
 page('metodo-tree.html', 'Método TREE® | PaTREEmonial Growth',
@@ -306,7 +309,7 @@ def pasos(lst):
 SIGLAS = [('SAPI', 'Sociedad anónima promotora de inversión: la empresa mexicana de la que usted es accionista.'), ('JV', 'Joint venture o coinversión: el contrato con el que participa desde Estados Unidos.'), ('LLC', 'Limited liability company: la empresa en Texas que administra el capital.'), ('DFW', 'Dallas–Fort Worth, el área metropolitana donde están los proyectos.')]
 page('como-invertir.html', 'Cómo invertir | PaTREEmonial Growth',
 'Dos rutas de entrada, desde México o desde Estados Unidos, con las mismas reglas. Conozca su camino paso a paso y el ciclo de 12 meses.', head('Dos rutas de entrada', 'Su capital entra desde donde está.',
-'Usted puede invertir desde México o desde Estados Unidos. En ambos casos aplican las mismas reglas.') + f'''
+'Usted puede invertir desde México o desde Estados Unidos. En ambos casos aplican las mismas reglas.', photo='casa') + f'''
 <section>
   <div class="wrap">
     <div class="rutas rv" role="table" aria-label="Comparación de las dos rutas de entrada">
