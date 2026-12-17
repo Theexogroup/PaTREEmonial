@@ -100,3 +100,4 @@ Tabla de rutas, pasos de firma, recompra y ventana anual, y principios no negoci
 - 17-dic-2026 · Redes del cliente: Instagram (instagram.com/patreemonial) y Facebook (facebook.com/Patreemonial), en el pie de página y en Contacto.
 - 17-dic-2026 · Borrador del aviso de privacidad integral en `interno/AVISO-DE-PRIVACIDAD.md`, redactado con la información del proyecto. Se publica solo cuando el cliente complete razón social, domicilio y correo de privacidad, y lo valide un abogado. El generador lo convierte en página automáticamente cuando ya no quedan datos entre corchetes.
 - 17-dic-2026 · Los documentos internos se movieron a `interno/` y, junto con `herramientas/`, quedan bloqueados en el sitio público (404) mediante `functions/_middleware.js`.
+- 17-dic-2026 · Por decisión del cliente, el aviso de privacidad se publica sin razón social ni domicilio; correo de privacidad: patreemonial@gmail.com. Pendiente agregarlos (lo exige la ley) y validación legal.

@@ -1,14 +1,14 @@
 # Aviso de privacidad integral · PaTREEmonial Growth
 
-> **BORRADOR para revisión legal.** Los datos entre corchetes [ ] los debe completar el cliente. No se publica en el sitio hasta completarlos y que un abogado lo valide.
+> Publicado por decisión del cliente (17-dic-2026) sin razón social ni domicilio del responsable. Pendiente: agregarlos y validación por abogado.
 
 Última actualización: 17 de diciembre de 2026.
 
-## 1. Identidad y domicilio del responsable
+## 1. Responsable de sus datos
 
-[RAZÓN SOCIAL], que opera la marca PaTREEmonial Growth (en adelante, «PaTREEmonial»), con domicilio en [DOMICILIO COMPLETO], es responsable del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y demás normativa aplicable.
+PaTREEmonial Growth (en adelante, «PaTREEmonial») es responsable del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y demás normativa aplicable.
 
-Para cualquier asunto relacionado con sus datos personales, puede escribirnos a [CORREO DE PRIVACIDAD] o llamarnos al +52 477 157 9766.
+Para cualquier asunto relacionado con sus datos personales, puede escribirnos a patreemonial@gmail.com o llamarnos al +52 477 157 9766.
 
 ## 2. Datos personales que tratamos
 
@@ -48,7 +48,7 @@ Al compartirnos datos de otras personas (por ejemplo, beneficiarios), usted decl
 - Realizar encuestas de satisfacción.
 - Medir y mejorar nuestras campañas de publicidad.
 
-Puede autorizar estas finalidades al marcar la casilla de publicidad del formulario. Si no la marca, o si después cambia de opinión, escríbanos a [CORREO DE PRIVACIDAD] y dejaremos de usar sus datos para ellas. Negarse no afecta la atención de su solicitud ni su relación con nosotros.
+Puede autorizar estas finalidades al marcar la casilla de publicidad del formulario. Si no la marca, o si después cambia de opinión, escríbanos a patreemonial@gmail.com y dejaremos de usar sus datos para ellas. Negarse no afecta la atención de su solicitud ni su relación con nosotros.
 
 ## 4. Consentimiento
 
@@ -73,7 +73,7 @@ También usamos proveedores que tratan datos por cuenta nuestra y bajo nuestras 
 
 Usted tiene derecho a **acceder** a sus datos personales, **rectificarlos** si son inexactos o están incompletos, **cancelarlos** cuando considere que no se requieren para las finalidades señaladas, y **oponerse** a su tratamiento para fines específicos.
 
-Para ejercerlos, envíe una solicitud a [CORREO DE PRIVACIDAD] con:
+Para ejercerlos, envíe una solicitud a patreemonial@gmail.com con:
 
 1. Su nombre y un medio para comunicarle la respuesta.
 2. Copia de su identificación oficial o, en su caso, la de su representante legal y el documento que acredite la representación.
@@ -89,7 +89,7 @@ Puede revocar en cualquier momento el consentimiento que nos haya otorgado, por 
 
 ## 8. Cómo limitar el uso de sus datos
 
-Además de los medios anteriores, puede pedir que dejemos de enviarle comunicaciones comerciales escribiendo a [CORREO DE PRIVACIDAD] o respondiendo «BAJA» a nuestros mensajes. También puede inscribirse en el Registro Público para Evitar Publicidad de la Procuraduría Federal del Consumidor.
+Además de los medios anteriores, puede pedir que dejemos de enviarle comunicaciones comerciales escribiendo a patreemonial@gmail.com o respondiendo «BAJA» a nuestros mensajes. También puede inscribirse en el Registro Público para Evitar Publicidad de la Procuraduría Federal del Consumidor.
 
 ## 9. Cookies y tecnologías similares
 
