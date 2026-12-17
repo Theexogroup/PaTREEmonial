@@ -97,3 +97,6 @@ Tabla de rutas, pasos de firma, recompra y ventana anual, y principios no negoci
 
 - 17-dic-2026 · Foto aérea de crecimiento en DFW (enviada por el cliente) como encabezado de «Por qué Dallas» (`assets/img/fotos/dfw-crecimiento-aereo.jpg`). Pendiente confirmar origen y derechos de uso; parece imagen generada o de banco, no se presenta como proyecto propio.
 - 17-dic-2026 · Foto de revisión de reportes (enviada por el cliente) como encabezado de «Protección» (`assets/img/fotos/revision-reportes.jpg`). Parece foto de banco: pendiente confirmar licencia.
+- 17-dic-2026 · Redes del cliente: Instagram (instagram.com/patreemonial) y Facebook (facebook.com/Patreemonial), en el pie de página y en Contacto.
+- 17-dic-2026 · Borrador del aviso de privacidad integral en `interno/AVISO-DE-PRIVACIDAD.md`, redactado con la información del proyecto. Se publica solo cuando el cliente complete razón social, domicilio y correo de privacidad, y lo valide un abogado. El generador lo convierte en página automáticamente cuando ya no quedan datos entre corchetes.
+- 17-dic-2026 · Los documentos internos se movieron a `interno/` y, junto con `herramientas/`, quedan bloqueados en el sitio público (404) mediante `functions/_middleware.js`.

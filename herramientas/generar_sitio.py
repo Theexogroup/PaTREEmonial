@@ -8,6 +8,10 @@ def _v(f): return hashlib.md5(open(ROOT + f, 'rb').read()).hexdigest()[:8]
 
 WA_NUM = '+52 55 8867 3288'
 WA_LINK = 'https://wa.me/525588673288?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20PaTREEmonial'
+IG_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>'
+FB_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg>'
+SOCIAL = ('<div class="social"><a href="https://www.instagram.com/patreemonial" target="_blank" rel="noopener" aria-label="Instagram de PaTREEmonial">' + IG_SVG + '</a>'
+          '<a href="https://www.facebook.com/Patreemonial" target="_blank" rel="noopener" aria-label="Facebook de PaTREEmonial">' + FB_SVG + '</a></div>')
 WA_ICON = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#25D366"/><path fill="#fff" d="M16.02 6.5c-5.24 0-9.5 4.25-9.5 9.48 0 1.67.44 3.3 1.27 4.74L6.44 25.6l5.02-1.32a9.5 9.5 0 0 0 4.55 1.16h.01c5.23 0 9.49-4.25 9.49-9.48 0-2.53-.99-4.91-2.78-6.7a9.42 9.42 0 0 0-6.71-2.76zm0 17.33h-.01a7.88 7.88 0 0 1-4.01-1.1l-.29-.17-2.98.78.8-2.9-.19-.3a7.85 7.85 0 0 1-1.2-4.18c0-4.35 3.54-7.88 7.89-7.88 2.1 0 4.08.82 5.57 2.31a7.83 7.83 0 0 1 2.3 5.58c0 4.35-3.54 7.86-7.88 7.86zm4.32-5.89c-.24-.12-1.4-.69-1.62-.77-.22-.08-.37-.12-.53.12-.16.24-.61.77-.75.93-.14.16-.28.18-.51.06-.24-.12-1-.37-1.91-1.18-.7-.63-1.18-1.41-1.32-1.64-.14-.24-.01-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.53-1.28-.73-1.75-.19-.46-.39-.4-.53-.4h-.45c-.16 0-.42.06-.63.3-.22.24-.83.81-.83 1.97 0 1.16.85 2.29.97 2.45.12.16 1.67 2.55 4.05 3.57.57.24 1.01.39 1.35.5.57.18 1.09.15 1.5.09.46-.07 1.4-.57 1.6-1.12.2-.55.2-1.03.14-1.12-.06-.1-.22-.16-.46-.28z"/></svg>'
 
 # Íconos de línea (trazo marino, un solo detalle en bronce), según el manual
@@ -89,9 +93,9 @@ def page(fname, title, desc, body, noindex=False, abs_paths=False, home=False):
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div class="fbrand"><a href="{P}index.html" aria-label="PaTREEmonial Growth, ir al inicio"><img src="{P}assets/logos/patreemonial-vertical-blanco.svg" alt="PaTREEmonial Growth" width="220" height="234" loading="lazy"></a><p class="lema">Raíces firmes, patrimonio que crece.</p></div>
+      <div class="fbrand"><a href="{P}index.html" aria-label="PaTREEmonial Growth, ir al inicio"><img src="{P}assets/logos/patreemonial-vertical-blanco.svg" alt="PaTREEmonial Growth" width="220" height="234" loading="lazy"></a><p class="lema">Raíces firmes, patrimonio que crece.</p>{SOCIAL}</div>
       <div><h2 class="fh">Sitio</h2><ul>{''.join(f'<li><a href="{P}{h}">{t}</a></li>' for h, t in NAV[1:])}<li><a href="{P}contacto.html">Contacto</a></li></ul></div>
-      <div><h2 class="fh">Contacto</h2><ul><li><a href="tel:+524771579766">Teléfono +52 477 157 9766</a></li><li><a href="{WA_LINK}" target="_blank" rel="noopener">WhatsApp {WA_NUM}</a></li><li>México · Dallas–Fort Worth, Texas</li></ul></div>
+      <div><h2 class="fh">Contacto</h2><ul><li><a href="tel:+524771579766">Teléfono +52 477 157 9766</a></li><li><a href="{WA_LINK}" target="_blank" rel="noopener">WhatsApp {WA_NUM}</a></li><li>México · Dallas–Fort Worth, Texas</li><li><a href="https://www.instagram.com/patreemonial" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/Patreemonial" target="_blank" rel="noopener">Facebook</a></li></ul></div>
     </div>
     <div class="member"><span>Miembro de</span><a href="https://theexogroup.com" target="_blank" rel="noopener" aria-label="EXO GROUP"><img src="{P}assets/img/aliados/exogroup-blanco.png" alt="EXO GROUP" width="112" height="70" loading="lazy"></a></div>
     <div class="legalnote"><p>{LEGAL}</p><div><p>© <span id="yr">2026</span> PaTREEmonial Growth</p><div class="fbottom-links"><a href="{P}aviso-privacidad.html">Aviso de privacidad</a><button type="button" data-cookie-settings>Configurar cookies</button></div></div></div>
@@ -115,6 +119,8 @@ def cta(t='Tómese el tiempo que necesite. Aquí resolvemos sus dudas.', l='Conv
 
 TEL = '+52 477 157 9766'
 TEL_LINK = 'tel:+524771579766'
+IG = 'https://www.instagram.com/patreemonial'
+FB = 'https://www.facebook.com/Patreemonial'
 
 RECORRIDO = [
  ('aportacion', 'Usted', 'aporta su capital'),
@@ -507,6 +513,7 @@ page('contacto.html', 'Contacto | PaTREEmonial Growth',
         <div class="cinfo">
           <a href="{TEL_LINK}"><span>Teléfono</span><b>{TEL}</b></a>
           <a href="{WA_LINK}" target="_blank" rel="noopener"><span>WhatsApp</span><b>{WA_NUM}</b></a>
+          <div><span>Redes</span>{SOCIAL}</div>
         </div>
       </div>
       <form class="form" id="leadForm" novalidate>
@@ -531,15 +538,61 @@ page('contacto.html', 'Contacto | PaTREEmonial Growth',
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>''')
 
 # ================= AVISO DE PRIVACIDAD (en preparación) =================
-page('aviso-privacidad.html', 'Aviso de privacidad | PaTREEmonial Growth', 'Aviso de privacidad de PaTREEmonial Growth.',
-head('Legal', 'Aviso de privacidad', 'Estamos preparando el aviso de privacidad completo de PaTREEmonial Growth. Mientras tanto, si tiene dudas sobre el uso de sus datos, escríbanos por WhatsApp.') + '''
+# Aviso de privacidad: se genera desde interno/AVISO-DE-PRIVACIDAD.md solo cuando ya no tiene datos pendientes [ ].
+import re as _re, html as _html
+def _inline(t):
+    t = _html.escape(t, quote=False)
+    t = _re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
+    t = _re.sub(r'\*(.+?)\*', r'<em>\1</em>', t)
+    t = _re.sub(r'([\w.+-]+@[\w-]+\.[\w.]+)', r'<a href="mailto:\1">\1</a>', t)
+    return t
+def aviso_html(md):
+    out, toc, lst, fecha = [], [], None, ''
+    def close():
+        nonlocal lst
+        if lst: out.append(f'</{lst}>'); lst = None
+    for l in md.split('\n'):
+        s = l.strip()
+        if not s or s.startswith('# ') or s.startswith('>'): close(); continue
+        if s.startswith('Última actualización'): fecha = s; continue
+        m = _re.match(r'^## (\d+)\. (.+)$', s)
+        if m:
+            close(); aid = 'cookies' if 'Cookies' in m.group(2) else f'sec-{m.group(1)}'
+            toc.append((aid, m.group(1), m.group(2))); out.append(f'<h2 id="{aid}">{m.group(1)}. {_html.escape(m.group(2))}</h2>'); continue
+        if s.startswith('### '): close(); out.append(f'<h3>{_inline(s[4:])}</h3>'); continue
+        m = _re.match(r'^(-|\d+\.) (.+)$', s)
+        if m:
+            kind = 'ul' if m.group(1) == '-' else 'ol'
+            if lst != kind: close(); out.append(f'<{kind}>'); lst = kind
+            out.append(f'<li>{_inline(m.group(2))}</li>'); continue
+        close(); out.append(f'<p>{_inline(s)}</p>')
+    close()
+    t = '<ul class="toc">' + ''.join(f'<li><a href="#{a}"><span>{n}</span>{_html.escape(x)}</a></li>' for a, n, x in toc) + '</ul>'
+    return fecha, t, '\n'.join(out)
+
+_md = open(ROOT + 'interno/AVISO-DE-PRIVACIDAD.md').read()
+if '[' not in _md.split('\n', 4)[-1].replace('[ ]', ''):
+    _fecha, _toc, _body = aviso_html(_md)
+    page('aviso-privacidad.html', 'Aviso de privacidad | PaTREEmonial Growth', 'Aviso de privacidad integral de PaTREEmonial Growth: qué datos tratamos, para qué y cómo ejercer sus derechos.',
+    head('Legal', 'Aviso de privacidad', 'Cómo tratamos y protegemos sus datos personales, y cómo puede ejercer sus derechos.') + f'''
 <section>
-  <div class="wrap legal-doc" id="cookies">
-    <h2>Cookies y tecnologías similares</h2>
-    <p>Usamos tecnologías necesarias para la seguridad del sitio y del formulario. Las herramientas de analítica y publicidad solo se activan con su autorización, que puede cambiar en cualquier momento.</p>
+  <div class="wrap legal-doc">
+    <p class="meta">{_fecha}</p>
+    {_toc}
+    {_body}
     <p><button type="button" class="btn btn-primary" data-cookie-settings>Configurar cookies</button></p>
   </div>
 </section>''')
+else:
+    page('aviso-privacidad.html', 'Aviso de privacidad | PaTREEmonial Growth', 'Aviso de privacidad de PaTREEmonial Growth.',
+    head('Legal', 'Aviso de privacidad', 'Estamos preparando el aviso de privacidad completo de PaTREEmonial Growth. Mientras tanto, si tiene dudas sobre el uso de sus datos, escríbanos por WhatsApp.') + '''
+    <section>
+      <div class="wrap legal-doc" id="cookies">
+        <h2>Cookies y tecnologías similares</h2>
+        <p>Usamos tecnologías necesarias para la seguridad del sitio y del formulario. Las herramientas de analítica y publicidad solo se activan con su autorización, que puede cambiar en cualquier momento.</p>
+        <p><button type="button" class="btn btn-primary" data-cookie-settings>Configurar cookies</button></p>
+      </div>
+    </section>''')
 
 # ================= GRACIAS =================
 page('gracias.html', 'Gracias | PaTREEmonial Growth', 'Recibimos su solicitud.', f'''

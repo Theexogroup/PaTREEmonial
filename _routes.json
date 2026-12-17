@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/api/*", "/interno/*", "/herramientas/*", "/functions/*", "/INTERNO/*", "/Interno/*"],
+  "exclude": []
+}
